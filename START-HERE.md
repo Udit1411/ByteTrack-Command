@@ -1,4 +1,4 @@
-[Launch the interactive patrol console](https://bytetrack-command-patrol.kartik-n-s-7867.chatgpt.site) or see [the latest release notes](RELEASE.md). The following instructions apply to the archived replay and local service.
+[Launch the interactive patrol console](https://bytetrack-command.onrender.com) or see [the latest release notes](RELEASE.md). The following instructions apply to the archived replay and local service.
 
 # ByteTrack Command V4
 

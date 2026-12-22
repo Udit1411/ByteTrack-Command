@@ -1,6 +1,6 @@
 # ByteTrack Command
 
-[Open the public patrol console](https://bytetrack-command-patrol.kartik-n-s-7867.chatgpt.site) · [Read the engineering report](https://bytetrack-command-patrol.kartik-n-s-7867.chatgpt.site/ByteTrack-Report.pdf)
+[Open the public patrol console](https://bytetrack-command.onrender.com) · [Read the engineering report](https://bytetrack-command.onrender.com/ByteTrack-Report.pdf)
 
 ByteTrack Command is an AI-assisted drone security simulation. No aircraft, operator service or flight API is connected. A visitor can run every public scenario without signing in, starting Docker or supplying a model key.
 
