@@ -1,0 +1,8 @@
+.venv/
+data/*
+models/*
+!data/.gitkeep
+!models/.gitkeep
+*.pt
+__pycache__/
+.DS_Store

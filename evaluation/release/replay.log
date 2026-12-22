@@ -1,0 +1,13 @@
+all 64 frames, 61 distinct plotted positions, 95% coverage
+routine 8 frames, 8 distinct plotted positions, 100% coverage
+loiter 8 frames, 8 distinct plotted positions, 100% coverage
+escalation 13 frames, 13 distinct plotted positions, 100% coverage
+breach 8 frames, 8 distinct plotted positions, 100% coverage
+hazard 8 frames, 8 distinct plotted positions, 100% coverage
+vehicle 8 frames, 8 distinct plotted positions, 100% coverage
+gate 8 frames, 8 distinct plotted positions, 100% coverage
+fault 8 frames, 8 distinct plotted positions, 100% coverage
+wind 8 frames, 8 distinct plotted positions, 100% coverage
+outage 8 frames, 5 distinct plotted positions, 63% coverage
+daytime 8 frames, 8 distinct plotted positions, 100% coverage
+PASS 12 scenarios, 157 frames, 19 legs, 6 withheld poses, 0 requests. Rendered 720x390 and 340x206 canvases. No browser layout test.

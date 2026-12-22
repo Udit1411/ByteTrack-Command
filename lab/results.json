@@ -1,0 +1,70 @@
+{
+  "summary": {
+    "anomaly": {
+      "tn": 90,
+      "fp": 6,
+      "fn": 1,
+      "tp": 34,
+      "samples": 131
+    },
+    "train_samples": 1800,
+    "note": "Synthetic frame-level hazard proxy, not real-world accuracy. Tracking comparisons count matched observations and ID changes."
+  },
+  "scenes": [
+    {
+      "name": "Routine deliveries",
+      "coverage": 28,
+      "total": 28,
+      "high_observations": 84,
+      "two_stage_observations": 84,
+      "high_id_changes": 0,
+      "two_stage_id_changes": 0,
+      "selected": 13,
+      "alerts": 0
+    },
+    {
+      "name": "Low-confidence passage",
+      "coverage": 28,
+      "total": 28,
+      "high_observations": 81,
+      "two_stage_observations": 84,
+      "high_id_changes": 1,
+      "two_stage_id_changes": 0,
+      "selected": 13,
+      "alerts": 0
+    },
+    {
+      "name": "Restricted-lane dwell",
+      "coverage": 28,
+      "total": 28,
+      "high_observations": 84,
+      "two_stage_observations": 84,
+      "high_id_changes": 1,
+      "two_stage_id_changes": 1,
+      "selected": 13,
+      "alerts": 4
+    },
+    {
+      "name": "Close approach",
+      "coverage": 28,
+      "total": 28,
+      "high_observations": 82,
+      "two_stage_observations": 82,
+      "high_id_changes": 1,
+      "two_stage_id_changes": 1,
+      "selected": 13,
+      "alerts": 4
+    },
+    {
+      "name": "Delayed pose outage",
+      "coverage": 21,
+      "total": 28,
+      "high_observations": 63,
+      "two_stage_observations": 63,
+      "high_id_changes": 3,
+      "two_stage_id_changes": 3,
+      "selected": 18,
+      "alerts": 0
+    }
+  ]
+}

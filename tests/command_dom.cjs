@@ -1,0 +1,70 @@
+/* Live local HTTP + JS + real Canvas 2D rendering. Does not test browser layout. */
+const assert=require('node:assert/strict'),dashboard=require('./dashboard_harness.cjs');
+const base=process.argv[2]||'http://127.0.0.1:8001';
+(async()=>{
+  const {get,run,select,seek,find}=await dashboard({base});
+  const snapshot=()=>run('refresh()');
+  const wait=async (predicate,ms=16000)=>{
+    const deadline=Date.now()+ms;
+    while(Date.now()<deadline){
+      await snapshot();
+      if(predicate())return;
+      await new Promise(resolve=>setTimeout(resolve,110));
+    }
+    throw Error('Timed out waiting for '+predicate+' / '+get('error').textContent);
+  };
+  const locate=(section,txt)=>find(get(section),el=>el.tag==='button'&&el.textContent===txt);
+  const approval=()=>locate('alerts','Approve simulated action');
+  const done=()=>run("sid().status==='complete'");
+  const start=async id=>{select(id);await get('start').onclick();assert.equal(get('error').textContent,'')};
+  await start('escalation');
+  const patrol1=run('selection');
+  await wait(()=>run('state.frames.length>=2'));
+  get('play').onclick();const paused=run('model.frame.id');
+  await wait(()=>run('state.frames.length>=4'));assert.equal(run('model.frame.id'),paused);
+  get('live').onclick();assert.notEqual(run('model.frame.id'),paused);
+  select('hazard');assert(get('recorded').hidden&&get('records').hidden);
+  assert.match(get('map-title').textContent,/Smoke hazard/);assert(!get('mission').hidden);
+  await get('back').onclick();assert.equal(get('scenario').value,'escalation');
+  await wait(approval);
+  assert.equal(run('sid().status'),'running');
+  await approval().onclick();
+  assert.match(get('dispatch').textContent,/approved simulation/);
+  await wait(done);assert.match(get('alerts').textContent,/escalated/);
+  assert.match(get('alerts').textContent,/CRITICAL/);
+  seek(8);assert(!get('alerts').textContent.includes('CRITICAL'));assert(!approval());
+  get('live').onclick();assert(approval());
+  await locate('alerts','Reject').onclick();assert.match(get('dispatch').textContent,/rejected/);
+  console.log('PASS real HTTP live pause / follow, route switch mid-run, simulated approval, escalation, rewind without future severity, rejection.');
+  await run('ask("after hours loiter")');assert.match(get('answer').textContent,/1 recorded loiter/);
+  await get('citations').children[0].onclick();assert.match(get('frame-detail').textContent,/Join: matched/);
+  assert.equal(run('cursor'),7);
+  await run('ask("after hours loiter")');await run('ask("where was it?")');assert.match(get('answer').textContent,/1 recorded loiter/);
+  await run('ask("no loitering")');assert.match(get('answer').textContent,/not established/);
+  assert.equal(get('citations').children.length,0);
+  await start('outage');
+  assert.equal(get('answer').textContent,'');const patrol2=run('selection');
+  await wait(done);assert.equal(get('coverage').textContent,'63%');
+  seek(3);assert.equal(run('model.location'),'unverified');assert.equal(run('rendered.current'),null);
+  assert.equal(run('model.segments.length'),1);assert.match(get('pose').textContent,/Last verified fix/);
+  get('live').onclick();assert.equal(run('model.segments.length'),3);
+  get('filter').value='gap';get('filter').onchange();assert.equal(get('observations').children.length,3);
+  get('scope').checked=false;get('scope').onchange();await run('ask("loitering")');
+  await get('citations').children[0].onclick();
+  assert.equal(run('selection'),patrol1);assert.equal(get('scenario').value,'escalation');
+  assert.equal(run('cursor'),7);
+  get('history').value=patrol2;await get('history').onchange();
+  assert.equal(get('scenario').value,'outage');assert.equal(run('cursor'),null);
+  assert.equal(get('citations').children.length,0);
+  console.log('PASS citation, follow-up, abstention, cross-patrol navigation, filtering, pose withholding and non-bridged paths.');
+  const custom=await fetch(base+'/api/command/stream',{method:'POST',headers:{'Content-Type':'application/json'},
+    body:JSON.stringify({frames:[{timestamp:'2026-12-22T00:00:01Z',caption:'Missing telemetry'}],telemetry:[],rate:.1})});
+  assert.equal(custom.status,202);
+  const {id}=await custom.json();
+  await run('openRun('+JSON.stringify(id)+')');await wait(done);
+  assert.equal(run('model.location'),'unverified');assert.equal(run('model.last'),null);
+  assert.equal(get('start').disabled,true);assert.equal(get('focus').disabled,true);
+  select('gate');assert.equal(get('map-title').textContent,'Open gate');
+  assert.equal(get('error').textContent,'');
+  console.log('PASS custom stream without a pose, empty map fallback, switch back to built-ins. DOM harness only.');
+})().catch(err=>{console.error(err);process.exitCode=1});

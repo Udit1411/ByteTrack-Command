@@ -1,0 +1,5 @@
+services:
+  bytetrack:
+    build:
+      context: .
+      dockerfile: Dockerfile.command

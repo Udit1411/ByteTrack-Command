@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101418">
+<title>ByteTrack Command · Patrol console</title>
+<link rel="stylesheet" href="style.css?v=4">
+</head>
+<body>
+<header><div class="wrap bar">
+  <div class="brand"><i aria-hidden="true"></i>ByteTrack <span>Command</span></div>
+  <nav class="connected" aria-label="Workspaces"><a href="/command/" aria-current="page">Patrols</a><a href="/">Video review</a><a href="/lab/">Research lab</a><a href="engineering-notes.pdf">V2 report</a></nav>
+  <span id="environment" class="mode">Simulation only</span>
+</div></header>
+<main class="wrap">
+  <div class="toolbar">
+    <div class="title"><p class="overline">Industrial perimeter</p><h1>Patrol console</h1></div>
+    <div class="control-group">
+      <label class="connected">Run history<select id="history" aria-label="Run history"><option value="">No recordings</option></select></label>
+      <label>Scenario<select id="scenario" disabled aria-label="Patrol scenario"><option>Loading routes…</option></select></label>
+      <button id="start" class="primary" disabled>Start patrol</button>
+    </div>
+  </div>
+  <div class="notice" id="error" role="alert" hidden></div>
+  <div id="mission" role="status" hidden></div>
+  <div class="operations">
+    <section class="panel map-panel" id="overview" tabindex="-1" aria-label="Patrol map">
+      <div class="head">
+        <div><div class="eyeline"><span id="runstatus">Connecting</span><span id="reference"></span></div><h2 id="map-title">Site map</h2></div>
+        <div class="toggle"><button id="focus" aria-pressed="true">Route</button><button id="full" aria-pressed="false">Full site</button></div>
+      </div>
+      <div class="sections" id="legs" hidden></div>
+      <div class="map" id="map">
+        <canvas id="atlas" role="img" aria-label="Map loading"></canvas><div id="map-events"></div>
+        <span id="compass" aria-hidden="true">N</span><span class="scale" id="scale"></span>
+      </div>
+      <div class="under-map">
+        <strong id="map-badge">Loading map…</strong>
+        <div class="layers"><label><input id="trail" type="checkbox" checked>Path</label><label><input id="zones" type="checkbox" checked>Zones</label><label id="pin-label"><input id="pins" type="checkbox" checked>Incidents</label></div>
+      </div>
+      <div id="plan-info">
+        <p id="map-subtitle"></p>
+        <div class="plan-stats" id="plan-stats"></div>
+      </div>
+      <div id="timeline" hidden>
+        <div class="row"><strong id="replay-label"></strong><span id="time"></span></div>
+        <div class="rail"><div id="ticks"></div><input id="seek" type="range" min="0" max="0" value="0" aria-label="Replay evidence frame"></div>
+        <div class="row playback">
+          <div class="button-group"><button id="prev" aria-label="Previous frame">‹</button><button id="play">Replay</button><button id="next" aria-label="Next frame">›</button>
+          <select id="speed" aria-label="Playback speed"><option value="0.5">0.5×</option><option value="1" selected>1×</option><option value="2">2×</option><option value="4">4×</option></select></div>
+          <button id="live">Latest frame</button>
+        </div>
+      </div>
+      <div class="foot"><span>Illustrated site · Synthetic coordinates</span><span id="legend"></span></div>
+    </section>
+    <aside class="panel" id="picker">
+      <div class="head"><h2>Route library</h2><span class="muted" id="route-count"></span></div>
+      <div id="routes"></div>
+      <p class="hint" id="plan-hint">Choose a route to preview it. Start the simulation to see incoming frames and incidents.</p>
+      <button id="back" hidden>Return to recording</button>
+    </aside>
+    <aside id="recorded" hidden>
+      <section class="panel telemetry">
+        <div class="row"><h2 id="zone">Telemetry</h2><span id="join"></span></div>
+        <p id="pose"></p><div id="telemetry"></div>
+        <div id="frame-detail"></div>
+      </section>
+      <section class="panel incident-panel">
+        <div class="row"><h2>Incidents <span id="incidents"></span></h2><span id="incident-scope"></span></div>
+        <div id="alerts"></div>
+      </section>
+      <button id="preview">View route library</button>
+    </aside>
+  </div>
+  <div id="records" hidden>
+    <h2 class="totals">Full patrol totals</h2>
+    <div class="metrics">
+      <div>Indexed frames<b id="count"></b><small id="progress"></small></div>
+      <div>Verified telemetry<b id="coverage"></b><small id="ratio"></small></div>
+      <div>Mean processing<b id="latency"></b><small>Ingest to commit</small></div>
+      <div><span id="pending-heading">Decisions pending</span><b id="pending"></b><small>Full recording</small></div>
+    </div>
+    <div class="details">
+      <section class="panel list"><div class="row"><h2>Frame log</h2><select id="filter" aria-label="Frame filter"><option value="all">All frames</option><option value="events">Incident events</option><option value="gap">Telemetry gaps</option><option value="entities">Entities</option></select></div><div id="observations"></div></section>
+      <section class="panel connected"><div class="row"><h2>Evidence search</h2><label><input type="checkbox" id="scope" checked> This patrol</label></div>
+        <form id="query"><input id="question" aria-label="Question" placeholder="Where was smoke observed?" maxlength="400" required><button>Search</button></form>
+        <div class="suggestions"><button data-q="summarize patrol">Summary</button><button data-q="after hours loiter">Dwell</button><button data-q="battery wind fault">Safety</button><button data-q="where was it?">Where?</button></div>
+        <div id="answer" role="status"></div><div id="citations"></div>
+      </section>
+    </div>
+    <div class="details connected">
+      <section class="panel"><h2>Dispatch journal</h2><p class="hint">Simulated decisions for the full patrol. No aircraft is connected.</p><div id="dispatch"></div></section>
+      <section class="panel"><h2>Cross-patrol memory</h2><p class="hint">Synthetic entity IDs across saved patrols</p><div id="visits"></div><div id="memory"></div></section>
+    </div>
+  </div>
+  <footer>ByteTrack Command V4 · AI-assisted simulation · No physical flight control</footer>
+</main>
+<script src="map.js?v=4"></script>
+<script src="atlas.js?v=4"></script>
+<script src="app.js?v=4"></script>
+</body></html>

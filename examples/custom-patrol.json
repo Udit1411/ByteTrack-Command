@@ -1,0 +1,17 @@
+{
+  "rate": 0.5,
+  "frames": [
+    {
+      "timestamp": "2026-12-22T00:00:00Z",
+      "caption": "Scheduled delivery vehicle at simulated gate",
+      "entities": [{"kind":"vehicle","key":"demo-delivery","state":"entry","authorized":true}],
+      "pose": {"timestamp":"2026-12-22T00:00:00Z","arrival":"2026-12-22T00:00:00.200Z","latitude":20.0005,"longitude":85.0005,"altitude":35,"battery":90,"wind":4,"iso":400}
+    },
+    {
+      "timestamp": "2026-12-22T00:01:00Z",
+      "caption": "Simulated gate open after closing",
+      "entities": [{"kind":"gate","key":"demo-gate","state":"open"}],
+      "pose": {"timestamp":"2026-12-22T00:01:00Z","arrival":"2026-12-22T00:01:00.200Z","latitude":20.0005,"longitude":85.0005,"altitude":35,"battery":89,"wind":4,"iso":400}
+    }
+  ]
+}

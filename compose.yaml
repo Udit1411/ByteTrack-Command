@@ -1,0 +1,13 @@
+services:
+  bytetrack:
+    build: .
+    ports:
+      - "127.0.0.1:8001:8000"
+    environment:
+      BT_DEVICE: "${BT_DEVICE:-cpu}"
+      BT_MODEL: "${BT_MODEL:-yolo11n.pt}"
+      BT_DATA: /app/data
+    volumes:
+      - ./data:/app/data
+      - ./models:/app/models
+    init: true

@@ -1,0 +1,65 @@
+const fs=require('fs'),vm=require('node:vm'),assert=require('node:assert/strict');
+const sim=require('../public-demo/simulation.js'),data=vm.runInNewContext(fs.readFileSync('public-demo/streams.js','utf8')+'\nSTREAMS');
+const page=fs.readFileSync('ByteTrack-Replay.html','utf8');
+const recorded=JSON.parse(page.split('const RECORDINGS=')[1].split(';</script>')[0]);
+let time=0;
+const boot=storage=>sim(data,()=>time,storage);
+const start=(s,name)=>s('/patrols',{scenario:name}).id;
+const state=(s,id)=>s('/state?patrol='+id);
+const ask=(s,question,patrol,topic)=>s('/ask',{question,patrol,topic});
+const decision=(s,a,approve)=>s('/alerts/'+encodeURIComponent(a.id)+'/decision',{request_id:a.request.id,approve});
+let n=0,k=0;
+for(const name of Object.keys(data.streams)){
+ const s=boot(),id=start(s,name),ref=recorded.runs[name];
+ for(const [idx,f] of ref.frames.entries()){
+   const v=state(s,id);assert.equal(v.frames.length,idx+1);
+   const a=v.frames.at(-1);
+   assert.equal(a.zone,f.zone);assert.equal(Date.parse(a.t),Date.parse(f.t));assert.equal(a.payload.sync.status,f.payload.sync.status);
+   assert.deepEqual(a.payload.frame.pose,f.payload.frame.pose);
+   assert.deepEqual(a.payload.transitions.map(t=>[t.kind,t.event]),f.payload.transitions.map(t=>[t.kind,t.event]));
+   for(const h of v.alerts.flatMap(x=>x.history))assert(v.frames.some(z=>z.id===h.frame));
+   time+=900;n++;
+ }
+ const view=state(s,id);assert.equal(view.patrols[0].status,'complete');
+ const projection=v=>v.alerts.map(a=>[a.kind,a.severity,a.lifecycle,a.occurrences,a.history.map(h=>[h.event,h.severity,h.frame.split(':')[1]])]);
+ assert.deepEqual(projection(view),projection(ref));k+=view.alerts.length;
+ console.log('PASS',name,ref.frames.length,'frames,',view.alerts.length,'episodes');
+}
+console.log('Python parity:',n,'frames,',k,'incident episodes');
+let cache=null;const db={setItem:(_,v)=>cache=v,getItem:()=>cache};
+let s=boot(db),id=start(s,'escalation');time+=6300;
+let a=state(s,id).alerts[0];assert.equal(a.severity,'WARNING');
+assert.equal(decision(s,a,true).real_command_sent,false);assert.throws(()=>decision(s,a,true));
+time+=3600;
+let b=state(s,id).alerts[0];assert.equal(b.severity,'CRITICAL');assert.throws(()=>decision(s,a,false));
+s=boot(db);assert.equal(decision(s,b,false).status,'rejected');time+=900;
+assert.equal(ask(s,'dwell',id).citations.length,2);assert.equal(ask(s,'where was it?',id,'loiter').citations.length,2);
+assert.equal(ask(s,'00:07',id).citations[0].frame,id+':007');
+assert.equal(ask(s,'no person',id).citations.length,0);
+assert.equal(ask(s,'person',id).citations.length,12);
+const r=start(s,'routine');time+=7200;assert.equal(state(s,r).visits[0].entries,2);
+assert.equal(ask(s,'vehicle',r).citations.length,4);
+assert.equal(ask(s,'loitering',r).citations.length,0);assert.equal(ask(s,'loitering',null).citations.length,2);
+const r2=start(s,'routine');time+=7200;assert.equal(state(s,r2).visits[0].entries,4);
+assert.equal(boot()('/state').patrols.length,0);
+const w=start(s,'wind');time+=7200;assert.equal(state(s,w).dispatch.length,1);
+console.log('PASS dynamic decisions, stale revision rejection, session recovery, scope, frame citations, time, object, no evidence, repeated visits, tab isolation and safety deduplication');
+
+assert.equal(ask(s,'truck',r).citations.length,0);
+assert.equal(ask(s,'blue vehicle at main gate',r).citations.length,4);
+assert.equal(ask(s,'vehicle in loading yard',r).citations.length,0);
+assert.equal(ask(s,'red vehicle entries',r).citations.length,0);
+assert.deepEqual(ask(s,'How many times did the blue vehicle enter?',r).citations.map(x=>x.frame),[r+':001',r+':005']);
+assert.equal(ask(s,'entries',null).citations.length,4);
+assert.equal(ask(s,'where was it?',r,'entry').citations.length,2);
+assert.equal(ask(s,'dwell in loading yard',id).citations.length,0);
+const altered=JSON.parse(JSON.stringify(data)),sample=altered.streams.routine;
+sample.telemetry.reverse();
+const p=sample.telemetry.at(-1);
+sample.telemetry.push({...p,longitude:p.longitude+.0001});
+let simConflict=sim(altered,()=>time);
+const rid=start(simConflict,'routine');
+assert.equal(state(simConflict,rid).frames[0].payload.sync.status,'conflicting');
+time+=900;
+assert.equal(state(simConflict,rid).frames[1].payload.sync.status,'matched');
+console.log('PASS entry counts with evidence, zone and colour filters, unknown vehicle type abstention, conflicting and out-of-order telemetry');

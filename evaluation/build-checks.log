@@ -1,0 +1,9 @@
+compose.yaml YAML parsed
+compose.core.yaml YAML parsed
+compose.timescale.yaml YAML parsed
+Dockerfile COPY sources exist
+Dockerfile.command COPY sources exist
+docker executable: not available; Docker build not executed
+Launcher shell syntax: PASS
+Command dashboard JS syntax: PASS
+Python compile: PASS

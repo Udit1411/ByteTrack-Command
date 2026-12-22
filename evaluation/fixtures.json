@@ -1,0 +1,4473 @@
+{
+  "seed": 4126,
+  "description": "Independent labelled synthetic event-episode cases; no real footage, identity or VLM outputs.",
+  "cases": [
+    {
+      "id": "breach-0",
+      "negative_control": false,
+      "night_control": false,
+      "frames": [
+        {
+          "timestamp": "2026-01-02T00:00:00+00:00",
+          "arrival": "2026-01-02T00:00:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        },
+        {
+          "timestamp": "2026-01-02T00:01:00+00:00",
+          "arrival": "2026-01-02T00:01:00.030000+00:00",
+          "caption": "person intruder-0 breach",
+          "entities": [
+            {
+              "kind": "person",
+              "key": "intruder-0",
+              "state": "breach"
+            }
+          ]
+        },
+        {
+          "timestamp": "2026-01-02T00:02:00+00:00",
+          "arrival": "2026-01-02T00:02:00.030000+00:00",
+          "caption": "person intruder-0 breach",
+          "entities": [
+            {
+              "kind": "person",
+              "key": "intruder-0",
+              "state": "breach"
+            }
+          ]
+        },
+        {
+          "timestamp": "2026-01-02T00:03:00+00:00",
+          "arrival": "2026-01-02T00:03:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        },
+        {
+          "timestamp": "2026-01-02T00:04:00+00:00",
+          "arrival": "2026-01-02T00:04:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        },
+        {
+          "timestamp": "2026-01-02T00:05:00+00:00",
+          "arrival": "2026-01-02T00:05:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        }
+      ],
+      "telemetry": [
+        {
+          "timestamp": "2026-01-02T00:03:00+00:00",
+          "arrival": "2026-01-02T00:03:00.450000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:04:00+00:00",
+          "arrival": "2026-01-02T00:04:00.268000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:01:00+00:00",
+          "arrival": "2026-01-02T00:01:00.269000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:05:00+00:00",
+          "arrival": "2026-01-02T00:05:00.390000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:00:00+00:00",
+          "arrival": "2026-01-02T00:00:00.464000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:02:00+00:00",
+          "arrival": "2026-01-02T00:02:00.405000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        }
+      ],
+      "expected": [
+        {
+          "kind": "breach",
+          "entity": "intruder-0",
+          "opened_index": 1,
+          "severity": "CRITICAL"
+        }
+      ],
+      "queries": [
+        {
+          "question": "perimeter breach",
+          "relevant_indices": [
+            1
+          ],
+          "abstain": false
+        }
+      ]
+    },
+    {
+      "id": "breach-1",
+      "negative_control": false,
+      "night_control": false,
+      "frames": [
+        {
+          "timestamp": "2026-01-02T00:00:00+00:00",
+          "arrival": "2026-01-02T00:00:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        },
+        {
+          "timestamp": "2026-01-02T00:01:00+00:00",
+          "arrival": "2026-01-02T00:01:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        },
+        {
+          "timestamp": "2026-01-02T00:02:00+00:00",
+          "arrival": "2026-01-02T00:02:00.030000+00:00",
+          "caption": "person intruder-1 breach",
+          "entities": [
+            {
+              "kind": "person",
+              "key": "intruder-1",
+              "state": "breach"
+            }
+          ]
+        },
+        {
+          "timestamp": "2026-01-02T00:03:00+00:00",
+          "arrival": "2026-01-02T00:03:00.030000+00:00",
+          "caption": "person intruder-1 breach",
+          "entities": [
+            {
+              "kind": "person",
+              "key": "intruder-1",
+              "state": "breach"
+            }
+          ]
+        },
+        {
+          "timestamp": "2026-01-02T00:04:00+00:00",
+          "arrival": "2026-01-02T00:04:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        },
+        {
+          "timestamp": "2026-01-02T00:05:00+00:00",
+          "arrival": "2026-01-02T00:05:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        }
+      ],
+      "telemetry": [
+        {
+          "timestamp": "2026-01-02T00:04:00+00:00",
+          "arrival": "2026-01-02T00:04:00.455000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0015,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:05:00+00:00",
+          "arrival": "2026-01-02T00:05:00.545000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0015,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:03:00+00:00",
+          "arrival": "2026-01-02T00:03:00.068000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0015,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:01:00+00:00",
+          "arrival": "2026-01-02T00:01:00.509000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0015,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:02:00+00:00",
+          "arrival": "2026-01-02T00:02:00.592000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0015,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:00:00+00:00",
+          "arrival": "2026-01-02T00:00:00.394000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0015,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        }
+      ],
+      "expected": [
+        {
+          "kind": "breach",
+          "entity": "intruder-1",
+          "opened_index": 2,
+          "severity": "CRITICAL"
+        }
+      ],
+      "queries": [
+        {
+          "question": "perimeter breach",
+          "relevant_indices": [
+            2
+          ],
+          "abstain": false
+        }
+      ]
+    },
+    {
+      "id": "breach-2",
+      "negative_control": false,
+      "night_control": false,
+      "frames": [
+        {
+          "timestamp": "2026-01-02T00:00:00+00:00",
+          "arrival": "2026-01-02T00:00:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        },
+        {
+          "timestamp": "2026-01-02T00:01:00+00:00",
+          "arrival": "2026-01-02T00:01:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        },
+        {
+          "timestamp": "2026-01-02T00:02:00+00:00",
+          "arrival": "2026-01-02T00:02:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        },
+        {
+          "timestamp": "2026-01-02T00:03:00+00:00",
+          "arrival": "2026-01-02T00:03:00.030000+00:00",
+          "caption": "person intruder-2 breach",
+          "entities": [
+            {
+              "kind": "person",
+              "key": "intruder-2",
+              "state": "breach"
+            }
+          ]
+        },
+        {
+          "timestamp": "2026-01-02T00:04:00+00:00",
+          "arrival": "2026-01-02T00:04:00.030000+00:00",
+          "caption": "person intruder-2 breach",
+          "entities": [
+            {
+              "kind": "person",
+              "key": "intruder-2",
+              "state": "breach"
+            }
+          ]
+        },
+        {
+          "timestamp": "2026-01-02T00:05:00+00:00",
+          "arrival": "2026-01-02T00:05:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        }
+      ],
+      "telemetry": [
+        {
+          "timestamp": "2026-01-02T00:04:00+00:00",
+          "arrival": "2026-01-02T00:04:00.513000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:05:00+00:00",
+          "arrival": "2026-01-02T00:05:00.273000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:02:00+00:00",
+          "arrival": "2026-01-02T00:02:00.194000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:01:00+00:00",
+          "arrival": "2026-01-02T00:01:00.383000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:00:00+00:00",
+          "arrival": "2026-01-02T00:00:00.416000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:03:00+00:00",
+          "arrival": "2026-01-02T00:03:00.283000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        }
+      ],
+      "expected": [
+        {
+          "kind": "breach",
+          "entity": "intruder-2",
+          "opened_index": 3,
+          "severity": "CRITICAL"
+        }
+      ],
+      "queries": [
+        {
+          "question": "perimeter breach",
+          "relevant_indices": [
+            3
+          ],
+          "abstain": false
+        }
+      ]
+    },
+    {
+      "id": "breach-3",
+      "negative_control": false,
+      "night_control": false,
+      "frames": [
+        {
+          "timestamp": "2026-01-02T00:00:00+00:00",
+          "arrival": "2026-01-02T00:00:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        },
+        {
+          "timestamp": "2026-01-02T00:01:00+00:00",
+          "arrival": "2026-01-02T00:01:00.030000+00:00",
+          "caption": "person intruder-3 breach",
+          "entities": [
+            {
+              "kind": "person",
+              "key": "intruder-3",
+              "state": "breach"
+            }
+          ]
+        },
+        {
+          "timestamp": "2026-01-02T00:02:00+00:00",
+          "arrival": "2026-01-02T00:02:00.030000+00:00",
+          "caption": "person intruder-3 breach",
+          "entities": [
+            {
+              "kind": "person",
+              "key": "intruder-3",
+              "state": "breach"
+            }
+          ]
+        },
+        {
+          "timestamp": "2026-01-02T00:03:00+00:00",
+          "arrival": "2026-01-02T00:03:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        },
+        {
+          "timestamp": "2026-01-02T00:04:00+00:00",
+          "arrival": "2026-01-02T00:04:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        },
+        {
+          "timestamp": "2026-01-02T00:05:00+00:00",
+          "arrival": "2026-01-02T00:05:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        }
+      ],
+      "telemetry": [
+        {
+          "timestamp": "2026-01-02T00:02:00+00:00",
+          "arrival": "2026-01-02T00:02:00.608000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0015,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:05:00+00:00",
+          "arrival": "2026-01-02T00:05:00.081000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0015,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:00:00+00:00",
+          "arrival": "2026-01-02T00:00:00.227000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0015,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:01:00+00:00",
+          "arrival": "2026-01-02T00:01:00.398000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0015,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:04:00+00:00",
+          "arrival": "2026-01-02T00:04:00.174000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0015,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:03:00+00:00",
+          "arrival": "2026-01-02T00:03:00.554000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0015,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        }
+      ],
+      "expected": [
+        {
+          "kind": "breach",
+          "entity": "intruder-3",
+          "opened_index": 1,
+          "severity": "CRITICAL"
+        }
+      ],
+      "queries": [
+        {
+          "question": "perimeter breach",
+          "relevant_indices": [
+            1
+          ],
+          "abstain": false
+        }
+      ]
+    },
+    {
+      "id": "breach-4",
+      "negative_control": false,
+      "night_control": false,
+      "frames": [
+        {
+          "timestamp": "2026-01-02T00:00:00+00:00",
+          "arrival": "2026-01-02T00:00:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        },
+        {
+          "timestamp": "2026-01-02T00:01:00+00:00",
+          "arrival": "2026-01-02T00:01:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        },
+        {
+          "timestamp": "2026-01-02T00:02:00+00:00",
+          "arrival": "2026-01-02T00:02:00.030000+00:00",
+          "caption": "person intruder-4 breach",
+          "entities": [
+            {
+              "kind": "person",
+              "key": "intruder-4",
+              "state": "breach"
+            }
+          ]
+        },
+        {
+          "timestamp": "2026-01-02T00:03:00+00:00",
+          "arrival": "2026-01-02T00:03:00.030000+00:00",
+          "caption": "person intruder-4 breach",
+          "entities": [
+            {
+              "kind": "person",
+              "key": "intruder-4",
+              "state": "breach"
+            }
+          ]
+        },
+        {
+          "timestamp": "2026-01-02T00:04:00+00:00",
+          "arrival": "2026-01-02T00:04:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        },
+        {
+          "timestamp": "2026-01-02T00:05:00+00:00",
+          "arrival": "2026-01-02T00:05:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        }
+      ],
+      "telemetry": [
+        {
+          "timestamp": "2026-01-02T00:04:00+00:00",
+          "arrival": "2026-01-02T00:04:00.244000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:03:00+00:00",
+          "arrival": "2026-01-02T00:03:00.215000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:05:00+00:00",
+          "arrival": "2026-01-02T00:05:00.561000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:02:00+00:00",
+          "arrival": "2026-01-02T00:02:00.288000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:01:00+00:00",
+          "arrival": "2026-01-02T00:01:00.216000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:00:00+00:00",
+          "arrival": "2026-01-02T00:00:00.505000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        }
+      ],
+      "expected": [
+        {
+          "kind": "breach",
+          "entity": "intruder-4",
+          "opened_index": 2,
+          "severity": "CRITICAL"
+        }
+      ],
+      "queries": [
+        {
+          "question": "perimeter breach",
+          "relevant_indices": [
+            2
+          ],
+          "abstain": false
+        }
+      ]
+    },
+    {
+      "id": "breach-5",
+      "negative_control": false,
+      "night_control": false,
+      "frames": [
+        {
+          "timestamp": "2026-01-02T00:00:00+00:00",
+          "arrival": "2026-01-02T00:00:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        },
+        {
+          "timestamp": "2026-01-02T00:01:00+00:00",
+          "arrival": "2026-01-02T00:01:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        },
+        {
+          "timestamp": "2026-01-02T00:02:00+00:00",
+          "arrival": "2026-01-02T00:02:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        },
+        {
+          "timestamp": "2026-01-02T00:03:00+00:00",
+          "arrival": "2026-01-02T00:03:00.030000+00:00",
+          "caption": "person intruder-5 breach",
+          "entities": [
+            {
+              "kind": "person",
+              "key": "intruder-5",
+              "state": "breach"
+            }
+          ]
+        },
+        {
+          "timestamp": "2026-01-02T00:04:00+00:00",
+          "arrival": "2026-01-02T00:04:00.030000+00:00",
+          "caption": "person intruder-5 breach",
+          "entities": [
+            {
+              "kind": "person",
+              "key": "intruder-5",
+              "state": "breach"
+            }
+          ]
+        },
+        {
+          "timestamp": "2026-01-02T00:05:00+00:00",
+          "arrival": "2026-01-02T00:05:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        }
+      ],
+      "telemetry": [
+        {
+          "timestamp": "2026-01-02T00:04:00+00:00",
+          "arrival": "2026-01-02T00:04:00.569000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0015,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:00:00+00:00",
+          "arrival": "2026-01-02T00:00:00.075000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0015,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:03:00+00:00",
+          "arrival": "2026-01-02T00:03:00.091000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0015,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:02:00+00:00",
+          "arrival": "2026-01-02T00:02:00.534000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0015,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:01:00+00:00",
+          "arrival": "2026-01-02T00:01:00.135000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0015,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:05:00+00:00",
+          "arrival": "2026-01-02T00:05:00.075000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0015,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        }
+      ],
+      "expected": [
+        {
+          "kind": "breach",
+          "entity": "intruder-5",
+          "opened_index": 3,
+          "severity": "CRITICAL"
+        }
+      ],
+      "queries": [
+        {
+          "question": "perimeter breach",
+          "relevant_indices": [
+            3
+          ],
+          "abstain": false
+        }
+      ]
+    },
+    {
+      "id": "hazard-0",
+      "negative_control": false,
+      "night_control": false,
+      "frames": [
+        {
+          "timestamp": "2026-01-02T00:00:00+00:00",
+          "arrival": "2026-01-02T00:00:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        },
+        {
+          "timestamp": "2026-01-02T00:01:00+00:00",
+          "arrival": "2026-01-02T00:01:00.030000+00:00",
+          "caption": "hazard hazard-0 smoke",
+          "entities": [
+            {
+              "kind": "hazard",
+              "key": "hazard-0",
+              "state": "smoke"
+            }
+          ]
+        },
+        {
+          "timestamp": "2026-01-02T00:02:00+00:00",
+          "arrival": "2026-01-02T00:02:00.030000+00:00",
+          "caption": "hazard hazard-0 smoke",
+          "entities": [
+            {
+              "kind": "hazard",
+              "key": "hazard-0",
+              "state": "smoke"
+            }
+          ]
+        },
+        {
+          "timestamp": "2026-01-02T00:03:00+00:00",
+          "arrival": "2026-01-02T00:03:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        },
+        {
+          "timestamp": "2026-01-02T00:04:00+00:00",
+          "arrival": "2026-01-02T00:04:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        },
+        {
+          "timestamp": "2026-01-02T00:05:00+00:00",
+          "arrival": "2026-01-02T00:05:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        }
+      ],
+      "telemetry": [
+        {
+          "timestamp": "2026-01-02T00:00:00+00:00",
+          "arrival": "2026-01-02T00:00:00.377000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:03:00+00:00",
+          "arrival": "2026-01-02T00:03:00.594000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:02:00+00:00",
+          "arrival": "2026-01-02T00:02:00.103000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:04:00+00:00",
+          "arrival": "2026-01-02T00:04:00.532000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:01:00+00:00",
+          "arrival": "2026-01-02T00:01:00.217000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:05:00+00:00",
+          "arrival": "2026-01-02T00:05:00.250000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        }
+      ],
+      "expected": [
+        {
+          "kind": "hazard",
+          "entity": "hazard-0",
+          "opened_index": 1,
+          "severity": "EMERGENCY"
+        }
+      ],
+      "queries": [
+        {
+          "question": "hazard",
+          "relevant_indices": [
+            1
+          ],
+          "abstain": false
+        }
+      ]
+    },
+    {
+      "id": "hazard-1",
+      "negative_control": false,
+      "night_control": false,
+      "frames": [
+        {
+          "timestamp": "2026-01-02T00:00:00+00:00",
+          "arrival": "2026-01-02T00:00:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        },
+        {
+          "timestamp": "2026-01-02T00:01:00+00:00",
+          "arrival": "2026-01-02T00:01:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        },
+        {
+          "timestamp": "2026-01-02T00:02:00+00:00",
+          "arrival": "2026-01-02T00:02:00.030000+00:00",
+          "caption": "hazard hazard-1 fire",
+          "entities": [
+            {
+              "kind": "hazard",
+              "key": "hazard-1",
+              "state": "fire"
+            }
+          ]
+        },
+        {
+          "timestamp": "2026-01-02T00:03:00+00:00",
+          "arrival": "2026-01-02T00:03:00.030000+00:00",
+          "caption": "hazard hazard-1 fire",
+          "entities": [
+            {
+              "kind": "hazard",
+              "key": "hazard-1",
+              "state": "fire"
+            }
+          ]
+        },
+        {
+          "timestamp": "2026-01-02T00:04:00+00:00",
+          "arrival": "2026-01-02T00:04:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        },
+        {
+          "timestamp": "2026-01-02T00:05:00+00:00",
+          "arrival": "2026-01-02T00:05:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        }
+      ],
+      "telemetry": [
+        {
+          "timestamp": "2026-01-02T00:00:00+00:00",
+          "arrival": "2026-01-02T00:00:00.483000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:02:00+00:00",
+          "arrival": "2026-01-02T00:02:00.519000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:04:00+00:00",
+          "arrival": "2026-01-02T00:04:00.313000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:03:00+00:00",
+          "arrival": "2026-01-02T00:03:00.383000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:05:00+00:00",
+          "arrival": "2026-01-02T00:05:00.459000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:01:00+00:00",
+          "arrival": "2026-01-02T00:01:00.338000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        }
+      ],
+      "expected": [
+        {
+          "kind": "hazard",
+          "entity": "hazard-1",
+          "opened_index": 2,
+          "severity": "EMERGENCY"
+        }
+      ],
+      "queries": [
+        {
+          "question": "hazard",
+          "relevant_indices": [
+            2
+          ],
+          "abstain": false
+        }
+      ]
+    },
+    {
+      "id": "hazard-2",
+      "negative_control": false,
+      "night_control": false,
+      "frames": [
+        {
+          "timestamp": "2026-01-02T00:00:00+00:00",
+          "arrival": "2026-01-02T00:00:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        },
+        {
+          "timestamp": "2026-01-02T00:01:00+00:00",
+          "arrival": "2026-01-02T00:01:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        },
+        {
+          "timestamp": "2026-01-02T00:02:00+00:00",
+          "arrival": "2026-01-02T00:02:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        },
+        {
+          "timestamp": "2026-01-02T00:03:00+00:00",
+          "arrival": "2026-01-02T00:03:00.030000+00:00",
+          "caption": "hazard hazard-2 spill",
+          "entities": [
+            {
+              "kind": "hazard",
+              "key": "hazard-2",
+              "state": "spill"
+            }
+          ]
+        },
+        {
+          "timestamp": "2026-01-02T00:04:00+00:00",
+          "arrival": "2026-01-02T00:04:00.030000+00:00",
+          "caption": "hazard hazard-2 spill",
+          "entities": [
+            {
+              "kind": "hazard",
+              "key": "hazard-2",
+              "state": "spill"
+            }
+          ]
+        },
+        {
+          "timestamp": "2026-01-02T00:05:00+00:00",
+          "arrival": "2026-01-02T00:05:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        }
+      ],
+      "telemetry": [
+        {
+          "timestamp": "2026-01-02T00:03:00+00:00",
+          "arrival": "2026-01-02T00:03:00.549000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:05:00+00:00",
+          "arrival": "2026-01-02T00:05:00.099000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:02:00+00:00",
+          "arrival": "2026-01-02T00:02:00.567000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:04:00+00:00",
+          "arrival": "2026-01-02T00:04:00.554000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:00:00+00:00",
+          "arrival": "2026-01-02T00:00:00.471000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:01:00+00:00",
+          "arrival": "2026-01-02T00:01:00.355000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        }
+      ],
+      "expected": [
+        {
+          "kind": "hazard",
+          "entity": "hazard-2",
+          "opened_index": 3,
+          "severity": "EMERGENCY"
+        }
+      ],
+      "queries": [
+        {
+          "question": "hazard",
+          "relevant_indices": [
+            3
+          ],
+          "abstain": false
+        }
+      ]
+    },
+    {
+      "id": "hazard-3",
+      "negative_control": false,
+      "night_control": false,
+      "frames": [
+        {
+          "timestamp": "2026-01-02T00:00:00+00:00",
+          "arrival": "2026-01-02T00:00:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        },
+        {
+          "timestamp": "2026-01-02T00:01:00+00:00",
+          "arrival": "2026-01-02T00:01:00.030000+00:00",
+          "caption": "hazard hazard-3 smoke",
+          "entities": [
+            {
+              "kind": "hazard",
+              "key": "hazard-3",
+              "state": "smoke"
+            }
+          ]
+        },
+        {
+          "timestamp": "2026-01-02T00:02:00+00:00",
+          "arrival": "2026-01-02T00:02:00.030000+00:00",
+          "caption": "hazard hazard-3 smoke",
+          "entities": [
+            {
+              "kind": "hazard",
+              "key": "hazard-3",
+              "state": "smoke"
+            }
+          ]
+        },
+        {
+          "timestamp": "2026-01-02T00:03:00+00:00",
+          "arrival": "2026-01-02T00:03:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        },
+        {
+          "timestamp": "2026-01-02T00:04:00+00:00",
+          "arrival": "2026-01-02T00:04:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        },
+        {
+          "timestamp": "2026-01-02T00:05:00+00:00",
+          "arrival": "2026-01-02T00:05:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        }
+      ],
+      "telemetry": [
+        {
+          "timestamp": "2026-01-02T00:03:00+00:00",
+          "arrival": "2026-01-02T00:03:00.378000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:05:00+00:00",
+          "arrival": "2026-01-02T00:05:00.100000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:01:00+00:00",
+          "arrival": "2026-01-02T00:01:00.394000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:04:00+00:00",
+          "arrival": "2026-01-02T00:04:00.357000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:02:00+00:00",
+          "arrival": "2026-01-02T00:02:00.643000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:00:00+00:00",
+          "arrival": "2026-01-02T00:00:00.367000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        }
+      ],
+      "expected": [
+        {
+          "kind": "hazard",
+          "entity": "hazard-3",
+          "opened_index": 1,
+          "severity": "EMERGENCY"
+        }
+      ],
+      "queries": [
+        {
+          "question": "hazard",
+          "relevant_indices": [
+            1
+          ],
+          "abstain": false
+        }
+      ]
+    },
+    {
+      "id": "hazard-4",
+      "negative_control": false,
+      "night_control": false,
+      "frames": [
+        {
+          "timestamp": "2026-01-02T00:00:00+00:00",
+          "arrival": "2026-01-02T00:00:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        },
+        {
+          "timestamp": "2026-01-02T00:01:00+00:00",
+          "arrival": "2026-01-02T00:01:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        },
+        {
+          "timestamp": "2026-01-02T00:02:00+00:00",
+          "arrival": "2026-01-02T00:02:00.030000+00:00",
+          "caption": "hazard hazard-4 fire",
+          "entities": [
+            {
+              "kind": "hazard",
+              "key": "hazard-4",
+              "state": "fire"
+            }
+          ]
+        },
+        {
+          "timestamp": "2026-01-02T00:03:00+00:00",
+          "arrival": "2026-01-02T00:03:00.030000+00:00",
+          "caption": "hazard hazard-4 fire",
+          "entities": [
+            {
+              "kind": "hazard",
+              "key": "hazard-4",
+              "state": "fire"
+            }
+          ]
+        },
+        {
+          "timestamp": "2026-01-02T00:04:00+00:00",
+          "arrival": "2026-01-02T00:04:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        },
+        {
+          "timestamp": "2026-01-02T00:05:00+00:00",
+          "arrival": "2026-01-02T00:05:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        }
+      ],
+      "telemetry": [
+        {
+          "timestamp": "2026-01-02T00:00:00+00:00",
+          "arrival": "2026-01-02T00:00:00.118000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:01:00+00:00",
+          "arrival": "2026-01-02T00:01:00.070000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:04:00+00:00",
+          "arrival": "2026-01-02T00:04:00.557000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:02:00+00:00",
+          "arrival": "2026-01-02T00:02:00.578000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:03:00+00:00",
+          "arrival": "2026-01-02T00:03:00.231000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:05:00+00:00",
+          "arrival": "2026-01-02T00:05:00.427000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        }
+      ],
+      "expected": [
+        {
+          "kind": "hazard",
+          "entity": "hazard-4",
+          "opened_index": 2,
+          "severity": "EMERGENCY"
+        }
+      ],
+      "queries": [
+        {
+          "question": "hazard",
+          "relevant_indices": [
+            2
+          ],
+          "abstain": false
+        }
+      ]
+    },
+    {
+      "id": "hazard-5",
+      "negative_control": false,
+      "night_control": false,
+      "frames": [
+        {
+          "timestamp": "2026-01-02T00:00:00+00:00",
+          "arrival": "2026-01-02T00:00:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        },
+        {
+          "timestamp": "2026-01-02T00:01:00+00:00",
+          "arrival": "2026-01-02T00:01:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        },
+        {
+          "timestamp": "2026-01-02T00:02:00+00:00",
+          "arrival": "2026-01-02T00:02:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        },
+        {
+          "timestamp": "2026-01-02T00:03:00+00:00",
+          "arrival": "2026-01-02T00:03:00.030000+00:00",
+          "caption": "hazard hazard-5 spill",
+          "entities": [
+            {
+              "kind": "hazard",
+              "key": "hazard-5",
+              "state": "spill"
+            }
+          ]
+        },
+        {
+          "timestamp": "2026-01-02T00:04:00+00:00",
+          "arrival": "2026-01-02T00:04:00.030000+00:00",
+          "caption": "hazard hazard-5 spill",
+          "entities": [
+            {
+              "kind": "hazard",
+              "key": "hazard-5",
+              "state": "spill"
+            }
+          ]
+        },
+        {
+          "timestamp": "2026-01-02T00:05:00+00:00",
+          "arrival": "2026-01-02T00:05:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        }
+      ],
+      "telemetry": [
+        {
+          "timestamp": "2026-01-02T00:01:00+00:00",
+          "arrival": "2026-01-02T00:01:00.174000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:05:00+00:00",
+          "arrival": "2026-01-02T00:05:00.405000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:03:00+00:00",
+          "arrival": "2026-01-02T00:03:05+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:00:00+00:00",
+          "arrival": "2026-01-02T00:00:00.483000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:04:00+00:00",
+          "arrival": "2026-01-02T00:04:00.586000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:02:00+00:00",
+          "arrival": "2026-01-02T00:02:00.194000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        }
+      ],
+      "expected": [
+        {
+          "kind": "hazard",
+          "entity": "hazard-5",
+          "opened_index": 3,
+          "severity": "EMERGENCY"
+        },
+        {
+          "kind": "telemetry",
+          "entity": "drone",
+          "opened_index": 3,
+          "severity": "WARNING"
+        }
+      ],
+      "queries": [
+        {
+          "question": "hazard",
+          "relevant_indices": [
+            3
+          ],
+          "abstain": false
+        }
+      ]
+    },
+    {
+      "id": "negative-empty",
+      "negative_control": true,
+      "night_control": true,
+      "frames": [
+        {
+          "timestamp": "2026-01-02T00:00:00+00:00",
+          "arrival": "2026-01-02T00:00:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        },
+        {
+          "timestamp": "2026-01-02T00:01:00+00:00",
+          "arrival": "2026-01-02T00:01:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        },
+        {
+          "timestamp": "2026-01-02T00:02:00+00:00",
+          "arrival": "2026-01-02T00:02:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        },
+        {
+          "timestamp": "2026-01-02T00:03:00+00:00",
+          "arrival": "2026-01-02T00:03:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        },
+        {
+          "timestamp": "2026-01-02T00:04:00+00:00",
+          "arrival": "2026-01-02T00:04:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        },
+        {
+          "timestamp": "2026-01-02T00:05:00+00:00",
+          "arrival": "2026-01-02T00:05:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        },
+        {
+          "timestamp": "2026-01-02T00:06:00+00:00",
+          "arrival": "2026-01-02T00:06:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        },
+        {
+          "timestamp": "2026-01-02T00:07:00+00:00",
+          "arrival": "2026-01-02T00:07:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        }
+      ],
+      "telemetry": [
+        {
+          "timestamp": "2026-01-02T00:01:00+00:00",
+          "arrival": "2026-01-02T00:01:00.323000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:05:00+00:00",
+          "arrival": "2026-01-02T00:05:00.336000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:07:00+00:00",
+          "arrival": "2026-01-02T00:07:00.361000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:04:00+00:00",
+          "arrival": "2026-01-02T00:04:00.390000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:06:00+00:00",
+          "arrival": "2026-01-02T00:06:00.226000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:00:00+00:00",
+          "arrival": "2026-01-02T00:00:00.480000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:02:00+00:00",
+          "arrival": "2026-01-02T00:02:00.361000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:03:00+00:00",
+          "arrival": "2026-01-02T00:03:00.090000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        }
+      ],
+      "expected": [],
+      "queries": [
+        {
+          "question": "smoke",
+          "relevant_indices": [],
+          "abstain": true
+        }
+      ]
+    },
+    {
+      "id": "negative-authorized",
+      "negative_control": true,
+      "night_control": true,
+      "frames": [
+        {
+          "timestamp": "2026-01-02T00:00:00+00:00",
+          "arrival": "2026-01-02T00:00:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        },
+        {
+          "timestamp": "2026-01-02T00:01:00+00:00",
+          "arrival": "2026-01-02T00:01:00.030000+00:00",
+          "caption": "vehicle delivery entry",
+          "entities": [
+            {
+              "kind": "vehicle",
+              "key": "delivery",
+              "state": "entry",
+              "authorized": true
+            }
+          ]
+        },
+        {
+          "timestamp": "2026-01-02T00:02:00+00:00",
+          "arrival": "2026-01-02T00:02:00.030000+00:00",
+          "caption": "vehicle delivery entry",
+          "entities": [
+            {
+              "kind": "vehicle",
+              "key": "delivery",
+              "state": "entry",
+              "authorized": true
+            }
+          ]
+        },
+        {
+          "timestamp": "2026-01-02T00:03:00+00:00",
+          "arrival": "2026-01-02T00:03:00.030000+00:00",
+          "caption": "vehicle delivery entry",
+          "entities": [
+            {
+              "kind": "vehicle",
+              "key": "delivery",
+              "state": "entry",
+              "authorized": true
+            }
+          ]
+        },
+        {
+          "timestamp": "2026-01-02T00:04:00+00:00",
+          "arrival": "2026-01-02T00:04:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        },
+        {
+          "timestamp": "2026-01-02T00:05:00+00:00",
+          "arrival": "2026-01-02T00:05:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        }
+      ],
+      "telemetry": [
+        {
+          "timestamp": "2026-01-02T00:02:00+00:00",
+          "arrival": "2026-01-02T00:02:00.310000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:01:00+00:00",
+          "arrival": "2026-01-02T00:01:00.429000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:03:00+00:00",
+          "arrival": "2026-01-02T00:03:00.292000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:05:00+00:00",
+          "arrival": "2026-01-02T00:05:00.264000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:00:00+00:00",
+          "arrival": "2026-01-02T00:00:00.631000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:04:00+00:00",
+          "arrival": "2026-01-02T00:04:00.356000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        }
+      ],
+      "expected": [],
+      "queries": [
+        {
+          "question": "unauthorized vehicle",
+          "relevant_indices": [],
+          "abstain": true
+        }
+      ]
+    },
+    {
+      "id": "negative-daytime-person",
+      "negative_control": true,
+      "night_control": false,
+      "frames": [
+        {
+          "timestamp": "2026-01-02T12:00:00+00:00",
+          "arrival": "2026-01-02T12:00:00.030000+00:00",
+          "caption": "person worker present",
+          "entities": [
+            {
+              "kind": "person",
+              "key": "worker",
+              "state": "present"
+            }
+          ]
+        },
+        {
+          "timestamp": "2026-01-02T12:01:00+00:00",
+          "arrival": "2026-01-02T12:01:00.030000+00:00",
+          "caption": "person worker present",
+          "entities": [
+            {
+              "kind": "person",
+              "key": "worker",
+              "state": "present"
+            }
+          ]
+        },
+        {
+          "timestamp": "2026-01-02T12:02:00+00:00",
+          "arrival": "2026-01-02T12:02:00.030000+00:00",
+          "caption": "person worker present",
+          "entities": [
+            {
+              "kind": "person",
+              "key": "worker",
+              "state": "present"
+            }
+          ]
+        },
+        {
+          "timestamp": "2026-01-02T12:03:00+00:00",
+          "arrival": "2026-01-02T12:03:00.030000+00:00",
+          "caption": "person worker present",
+          "entities": [
+            {
+              "kind": "person",
+              "key": "worker",
+              "state": "present"
+            }
+          ]
+        },
+        {
+          "timestamp": "2026-01-02T12:04:00+00:00",
+          "arrival": "2026-01-02T12:04:00.030000+00:00",
+          "caption": "person worker present",
+          "entities": [
+            {
+              "kind": "person",
+              "key": "worker",
+              "state": "present"
+            }
+          ]
+        },
+        {
+          "timestamp": "2026-01-02T12:05:00+00:00",
+          "arrival": "2026-01-02T12:05:00.030000+00:00",
+          "caption": "person worker present",
+          "entities": [
+            {
+              "kind": "person",
+              "key": "worker",
+              "state": "present"
+            }
+          ]
+        },
+        {
+          "timestamp": "2026-01-02T12:06:00+00:00",
+          "arrival": "2026-01-02T12:06:00.030000+00:00",
+          "caption": "person worker present",
+          "entities": [
+            {
+              "kind": "person",
+              "key": "worker",
+              "state": "present"
+            }
+          ]
+        },
+        {
+          "timestamp": "2026-01-02T12:07:00+00:00",
+          "arrival": "2026-01-02T12:07:00.030000+00:00",
+          "caption": "person worker present",
+          "entities": [
+            {
+              "kind": "person",
+              "key": "worker",
+              "state": "present"
+            }
+          ]
+        }
+      ],
+      "telemetry": [
+        {
+          "timestamp": "2026-01-02T12:05:00+00:00",
+          "arrival": "2026-01-02T12:05:00.594000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T12:04:00+00:00",
+          "arrival": "2026-01-02T12:04:00.404000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T12:06:00+00:00",
+          "arrival": "2026-01-02T12:06:00.598000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T12:00:00+00:00",
+          "arrival": "2026-01-02T12:00:00.583000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T12:02:00+00:00",
+          "arrival": "2026-01-02T12:02:00.594000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T12:01:00+00:00",
+          "arrival": "2026-01-02T12:01:00.574000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T12:03:00+00:00",
+          "arrival": "2026-01-02T12:03:00.533000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T12:07:00+00:00",
+          "arrival": "2026-01-02T12:07:00.125000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        }
+      ],
+      "expected": [],
+      "queries": []
+    },
+    {
+      "id": "negative-short-dwell",
+      "negative_control": true,
+      "night_control": true,
+      "frames": [
+        {
+          "timestamp": "2026-01-02T00:00:00+00:00",
+          "arrival": "2026-01-02T00:00:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        },
+        {
+          "timestamp": "2026-01-02T00:01:00+00:00",
+          "arrival": "2026-01-02T00:01:00.030000+00:00",
+          "caption": "person visitor present",
+          "entities": [
+            {
+              "kind": "person",
+              "key": "visitor",
+              "state": "present"
+            }
+          ]
+        },
+        {
+          "timestamp": "2026-01-02T00:02:00+00:00",
+          "arrival": "2026-01-02T00:02:00.030000+00:00",
+          "caption": "person visitor present",
+          "entities": [
+            {
+              "kind": "person",
+              "key": "visitor",
+              "state": "present"
+            }
+          ]
+        },
+        {
+          "timestamp": "2026-01-02T00:03:00+00:00",
+          "arrival": "2026-01-02T00:03:00.030000+00:00",
+          "caption": "person visitor present",
+          "entities": [
+            {
+              "kind": "person",
+              "key": "visitor",
+              "state": "present"
+            }
+          ]
+        },
+        {
+          "timestamp": "2026-01-02T00:04:00+00:00",
+          "arrival": "2026-01-02T00:04:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        },
+        {
+          "timestamp": "2026-01-02T00:05:00+00:00",
+          "arrival": "2026-01-02T00:05:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        },
+        {
+          "timestamp": "2026-01-02T00:06:00+00:00",
+          "arrival": "2026-01-02T00:06:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        },
+        {
+          "timestamp": "2026-01-02T00:07:00+00:00",
+          "arrival": "2026-01-02T00:07:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        }
+      ],
+      "telemetry": [
+        {
+          "timestamp": "2026-01-02T00:02:00+00:00",
+          "arrival": "2026-01-02T00:02:00.621000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:04:00+00:00",
+          "arrival": "2026-01-02T00:04:00.279000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:06:00+00:00",
+          "arrival": "2026-01-02T00:06:00.362000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:05:00+00:00",
+          "arrival": "2026-01-02T00:05:00.141000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:07:00+00:00",
+          "arrival": "2026-01-02T00:07:00.200000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:01:00+00:00",
+          "arrival": "2026-01-02T00:01:00.596000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:00:00+00:00",
+          "arrival": "2026-01-02T00:00:00.318000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:03:00+00:00",
+          "arrival": "2026-01-02T00:03:00.317000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        }
+      ],
+      "expected": [],
+      "queries": []
+    },
+    {
+      "id": "negative-gate-closed",
+      "negative_control": true,
+      "night_control": true,
+      "frames": [
+        {
+          "timestamp": "2026-01-02T00:00:00+00:00",
+          "arrival": "2026-01-02T00:00:00.030000+00:00",
+          "caption": "gate main closed",
+          "entities": [
+            {
+              "kind": "gate",
+              "key": "main",
+              "state": "closed"
+            }
+          ]
+        },
+        {
+          "timestamp": "2026-01-02T00:01:00+00:00",
+          "arrival": "2026-01-02T00:01:00.030000+00:00",
+          "caption": "gate main closed",
+          "entities": [
+            {
+              "kind": "gate",
+              "key": "main",
+              "state": "closed"
+            }
+          ]
+        },
+        {
+          "timestamp": "2026-01-02T00:02:00+00:00",
+          "arrival": "2026-01-02T00:02:00.030000+00:00",
+          "caption": "gate main closed",
+          "entities": [
+            {
+              "kind": "gate",
+              "key": "main",
+              "state": "closed"
+            }
+          ]
+        },
+        {
+          "timestamp": "2026-01-02T00:03:00+00:00",
+          "arrival": "2026-01-02T00:03:00.030000+00:00",
+          "caption": "gate main closed",
+          "entities": [
+            {
+              "kind": "gate",
+              "key": "main",
+              "state": "closed"
+            }
+          ]
+        },
+        {
+          "timestamp": "2026-01-02T00:04:00+00:00",
+          "arrival": "2026-01-02T00:04:00.030000+00:00",
+          "caption": "gate main closed",
+          "entities": [
+            {
+              "kind": "gate",
+              "key": "main",
+              "state": "closed"
+            }
+          ]
+        },
+        {
+          "timestamp": "2026-01-02T00:05:00+00:00",
+          "arrival": "2026-01-02T00:05:00.030000+00:00",
+          "caption": "gate main closed",
+          "entities": [
+            {
+              "kind": "gate",
+              "key": "main",
+              "state": "closed"
+            }
+          ]
+        },
+        {
+          "timestamp": "2026-01-02T00:06:00+00:00",
+          "arrival": "2026-01-02T00:06:00.030000+00:00",
+          "caption": "gate main closed",
+          "entities": [
+            {
+              "kind": "gate",
+              "key": "main",
+              "state": "closed"
+            }
+          ]
+        },
+        {
+          "timestamp": "2026-01-02T00:07:00+00:00",
+          "arrival": "2026-01-02T00:07:00.030000+00:00",
+          "caption": "gate main closed",
+          "entities": [
+            {
+              "kind": "gate",
+              "key": "main",
+              "state": "closed"
+            }
+          ]
+        }
+      ],
+      "telemetry": [
+        {
+          "timestamp": "2026-01-02T00:01:00+00:00",
+          "arrival": "2026-01-02T00:01:00.280000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:05:00+00:00",
+          "arrival": "2026-01-02T00:05:00.258000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:04:00+00:00",
+          "arrival": "2026-01-02T00:04:00.543000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:03:00+00:00",
+          "arrival": "2026-01-02T00:03:00.605000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:00:00+00:00",
+          "arrival": "2026-01-02T00:00:00.454000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:07:00+00:00",
+          "arrival": "2026-01-02T00:07:00.435000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:02:00+00:00",
+          "arrival": "2026-01-02T00:02:00.115000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:06:00+00:00",
+          "arrival": "2026-01-02T00:06:00.415000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        }
+      ],
+      "expected": [],
+      "queries": []
+    },
+    {
+      "id": "negative-single-gust",
+      "negative_control": true,
+      "night_control": true,
+      "frames": [
+        {
+          "timestamp": "2026-01-02T00:00:00+00:00",
+          "arrival": "2026-01-02T00:00:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        },
+        {
+          "timestamp": "2026-01-02T00:01:00+00:00",
+          "arrival": "2026-01-02T00:01:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        },
+        {
+          "timestamp": "2026-01-02T00:02:00+00:00",
+          "arrival": "2026-01-02T00:02:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        },
+        {
+          "timestamp": "2026-01-02T00:03:00+00:00",
+          "arrival": "2026-01-02T00:03:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        },
+        {
+          "timestamp": "2026-01-02T00:04:00+00:00",
+          "arrival": "2026-01-02T00:04:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        },
+        {
+          "timestamp": "2026-01-02T00:05:00+00:00",
+          "arrival": "2026-01-02T00:05:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        },
+        {
+          "timestamp": "2026-01-02T00:06:00+00:00",
+          "arrival": "2026-01-02T00:06:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        },
+        {
+          "timestamp": "2026-01-02T00:07:00+00:00",
+          "arrival": "2026-01-02T00:07:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        }
+      ],
+      "telemetry": [
+        {
+          "timestamp": "2026-01-02T00:01:00+00:00",
+          "arrival": "2026-01-02T00:01:00.317000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:06:00+00:00",
+          "arrival": "2026-01-02T00:06:00.489000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:03:00+00:00",
+          "arrival": "2026-01-02T00:03:00.404000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 14,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:05:00+00:00",
+          "arrival": "2026-01-02T00:05:00.136000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:00:00+00:00",
+          "arrival": "2026-01-02T00:00:00.610000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:04:00+00:00",
+          "arrival": "2026-01-02T00:04:00.104000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:02:00+00:00",
+          "arrival": "2026-01-02T00:02:00.552000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:07:00+00:00",
+          "arrival": "2026-01-02T00:07:00.221000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        }
+      ],
+      "expected": [],
+      "queries": []
+    },
+    {
+      "id": "negative-threshold",
+      "negative_control": true,
+      "night_control": true,
+      "frames": [
+        {
+          "timestamp": "2026-01-02T00:00:00+00:00",
+          "arrival": "2026-01-02T00:00:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        },
+        {
+          "timestamp": "2026-01-02T00:01:00+00:00",
+          "arrival": "2026-01-02T00:01:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        },
+        {
+          "timestamp": "2026-01-02T00:02:00+00:00",
+          "arrival": "2026-01-02T00:02:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        },
+        {
+          "timestamp": "2026-01-02T00:03:00+00:00",
+          "arrival": "2026-01-02T00:03:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        },
+        {
+          "timestamp": "2026-01-02T00:04:00+00:00",
+          "arrival": "2026-01-02T00:04:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        },
+        {
+          "timestamp": "2026-01-02T00:05:00+00:00",
+          "arrival": "2026-01-02T00:05:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        },
+        {
+          "timestamp": "2026-01-02T00:06:00+00:00",
+          "arrival": "2026-01-02T00:06:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        },
+        {
+          "timestamp": "2026-01-02T00:07:00+00:00",
+          "arrival": "2026-01-02T00:07:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        }
+      ],
+      "telemetry": [
+        {
+          "timestamp": "2026-01-02T00:05:00+00:00",
+          "arrival": "2026-01-02T00:05:00.639000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 25,
+          "wind": 12,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:00:00+00:00",
+          "arrival": "2026-01-02T00:00:00.545000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 25,
+          "wind": 12,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:06:00+00:00",
+          "arrival": "2026-01-02T00:06:00.642000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 25,
+          "wind": 12,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:02:00+00:00",
+          "arrival": "2026-01-02T00:02:00.093000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 25,
+          "wind": 12,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:07:00+00:00",
+          "arrival": "2026-01-02T00:07:00.265000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 25,
+          "wind": 12,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:03:00+00:00",
+          "arrival": "2026-01-02T00:03:00.268000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 25,
+          "wind": 12,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:04:00+00:00",
+          "arrival": "2026-01-02T00:04:00.645000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 25,
+          "wind": 12,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:01:00+00:00",
+          "arrival": "2026-01-02T00:01:00.163000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 25,
+          "wind": 12,
+          "iso": 400
+        }
+      ],
+      "expected": [],
+      "queries": []
+    },
+    {
+      "id": "negative-yard-dwell",
+      "negative_control": true,
+      "night_control": true,
+      "frames": [
+        {
+          "timestamp": "2026-01-02T00:00:00+00:00",
+          "arrival": "2026-01-02T00:00:00.030000+00:00",
+          "caption": "person worker present",
+          "entities": [
+            {
+              "kind": "person",
+              "key": "worker",
+              "state": "present"
+            }
+          ]
+        },
+        {
+          "timestamp": "2026-01-02T00:01:00+00:00",
+          "arrival": "2026-01-02T00:01:00.030000+00:00",
+          "caption": "person worker present",
+          "entities": [
+            {
+              "kind": "person",
+              "key": "worker",
+              "state": "present"
+            }
+          ]
+        },
+        {
+          "timestamp": "2026-01-02T00:02:00+00:00",
+          "arrival": "2026-01-02T00:02:00.030000+00:00",
+          "caption": "person worker present",
+          "entities": [
+            {
+              "kind": "person",
+              "key": "worker",
+              "state": "present"
+            }
+          ]
+        },
+        {
+          "timestamp": "2026-01-02T00:03:00+00:00",
+          "arrival": "2026-01-02T00:03:00.030000+00:00",
+          "caption": "person worker present",
+          "entities": [
+            {
+              "kind": "person",
+              "key": "worker",
+              "state": "present"
+            }
+          ]
+        },
+        {
+          "timestamp": "2026-01-02T00:04:00+00:00",
+          "arrival": "2026-01-02T00:04:00.030000+00:00",
+          "caption": "person worker present",
+          "entities": [
+            {
+              "kind": "person",
+              "key": "worker",
+              "state": "present"
+            }
+          ]
+        },
+        {
+          "timestamp": "2026-01-02T00:05:00+00:00",
+          "arrival": "2026-01-02T00:05:00.030000+00:00",
+          "caption": "person worker present",
+          "entities": [
+            {
+              "kind": "person",
+              "key": "worker",
+              "state": "present"
+            }
+          ]
+        },
+        {
+          "timestamp": "2026-01-02T00:06:00+00:00",
+          "arrival": "2026-01-02T00:06:00.030000+00:00",
+          "caption": "person worker present",
+          "entities": [
+            {
+              "kind": "person",
+              "key": "worker",
+              "state": "present"
+            }
+          ]
+        },
+        {
+          "timestamp": "2026-01-02T00:07:00+00:00",
+          "arrival": "2026-01-02T00:07:00.030000+00:00",
+          "caption": "person worker present",
+          "entities": [
+            {
+              "kind": "person",
+              "key": "worker",
+              "state": "present"
+            }
+          ]
+        }
+      ],
+      "telemetry": [
+        {
+          "timestamp": "2026-01-02T00:03:00+00:00",
+          "arrival": "2026-01-02T00:03:00.445000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0015,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:05:00+00:00",
+          "arrival": "2026-01-02T00:05:00.131000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0015,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:00:00+00:00",
+          "arrival": "2026-01-02T00:00:00.501000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0015,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:04:00+00:00",
+          "arrival": "2026-01-02T00:04:00.525000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0015,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:01:00+00:00",
+          "arrival": "2026-01-02T00:01:00.581000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0015,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:07:00+00:00",
+          "arrival": "2026-01-02T00:07:00.466000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0015,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:02:00+00:00",
+          "arrival": "2026-01-02T00:02:00.415000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0015,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:06:00+00:00",
+          "arrival": "2026-01-02T00:06:00.330000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0015,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        }
+      ],
+      "expected": [],
+      "queries": []
+    },
+    {
+      "id": "loiter",
+      "negative_control": false,
+      "night_control": false,
+      "frames": [
+        {
+          "timestamp": "2026-01-02T00:00:00+00:00",
+          "arrival": "2026-01-02T00:00:00.030000+00:00",
+          "caption": "person visitor present",
+          "entities": [
+            {
+              "kind": "person",
+              "key": "visitor",
+              "state": "present"
+            }
+          ]
+        },
+        {
+          "timestamp": "2026-01-02T00:01:00+00:00",
+          "arrival": "2026-01-02T00:01:00.030000+00:00",
+          "caption": "person visitor present",
+          "entities": [
+            {
+              "kind": "person",
+              "key": "visitor",
+              "state": "present"
+            }
+          ]
+        },
+        {
+          "timestamp": "2026-01-02T00:02:00+00:00",
+          "arrival": "2026-01-02T00:02:00.030000+00:00",
+          "caption": "person visitor present",
+          "entities": [
+            {
+              "kind": "person",
+              "key": "visitor",
+              "state": "present"
+            }
+          ]
+        },
+        {
+          "timestamp": "2026-01-02T00:03:00+00:00",
+          "arrival": "2026-01-02T00:03:00.030000+00:00",
+          "caption": "person visitor present",
+          "entities": [
+            {
+              "kind": "person",
+              "key": "visitor",
+              "state": "present"
+            }
+          ]
+        },
+        {
+          "timestamp": "2026-01-02T00:04:00+00:00",
+          "arrival": "2026-01-02T00:04:00.030000+00:00",
+          "caption": "person visitor present",
+          "entities": [
+            {
+              "kind": "person",
+              "key": "visitor",
+              "state": "present"
+            }
+          ]
+        },
+        {
+          "timestamp": "2026-01-02T00:05:00+00:00",
+          "arrival": "2026-01-02T00:05:00.030000+00:00",
+          "caption": "person visitor present",
+          "entities": [
+            {
+              "kind": "person",
+              "key": "visitor",
+              "state": "present"
+            }
+          ]
+        },
+        {
+          "timestamp": "2026-01-02T00:06:00+00:00",
+          "arrival": "2026-01-02T00:06:00.030000+00:00",
+          "caption": "person visitor present",
+          "entities": [
+            {
+              "kind": "person",
+              "key": "visitor",
+              "state": "present"
+            }
+          ]
+        }
+      ],
+      "telemetry": [
+        {
+          "timestamp": "2026-01-02T00:05:00+00:00",
+          "arrival": "2026-01-02T00:05:00.633000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:04:00+00:00",
+          "arrival": "2026-01-02T00:04:00.533000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:06:00+00:00",
+          "arrival": "2026-01-02T00:06:00.411000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:03:00+00:00",
+          "arrival": "2026-01-02T00:03:00.130000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:00:00+00:00",
+          "arrival": "2026-01-02T00:00:00.329000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:01:00+00:00",
+          "arrival": "2026-01-02T00:01:00.495000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:02:00+00:00",
+          "arrival": "2026-01-02T00:02:00.468000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        }
+      ],
+      "expected": [
+        {
+          "kind": "loiter",
+          "entity": "visitor",
+          "opened_index": 6,
+          "severity": "WARNING"
+        }
+      ],
+      "queries": [
+        {
+          "question": "when was loitering",
+          "relevant_indices": [
+            6
+          ],
+          "abstain": false
+        }
+      ]
+    },
+    {
+      "id": "loiter-escalation",
+      "negative_control": false,
+      "night_control": false,
+      "frames": [
+        {
+          "timestamp": "2026-01-02T00:00:00+00:00",
+          "arrival": "2026-01-02T00:00:00.030000+00:00",
+          "caption": "person visitor present",
+          "entities": [
+            {
+              "kind": "person",
+              "key": "visitor",
+              "state": "present"
+            }
+          ]
+        },
+        {
+          "timestamp": "2026-01-02T00:01:00+00:00",
+          "arrival": "2026-01-02T00:01:00.030000+00:00",
+          "caption": "person visitor present",
+          "entities": [
+            {
+              "kind": "person",
+              "key": "visitor",
+              "state": "present"
+            }
+          ]
+        },
+        {
+          "timestamp": "2026-01-02T00:02:00+00:00",
+          "arrival": "2026-01-02T00:02:00.030000+00:00",
+          "caption": "person visitor present",
+          "entities": [
+            {
+              "kind": "person",
+              "key": "visitor",
+              "state": "present"
+            }
+          ]
+        },
+        {
+          "timestamp": "2026-01-02T00:03:00+00:00",
+          "arrival": "2026-01-02T00:03:00.030000+00:00",
+          "caption": "person visitor present",
+          "entities": [
+            {
+              "kind": "person",
+              "key": "visitor",
+              "state": "present"
+            }
+          ]
+        },
+        {
+          "timestamp": "2026-01-02T00:04:00+00:00",
+          "arrival": "2026-01-02T00:04:00.030000+00:00",
+          "caption": "person visitor present",
+          "entities": [
+            {
+              "kind": "person",
+              "key": "visitor",
+              "state": "present"
+            }
+          ]
+        },
+        {
+          "timestamp": "2026-01-02T00:05:00+00:00",
+          "arrival": "2026-01-02T00:05:00.030000+00:00",
+          "caption": "person visitor present",
+          "entities": [
+            {
+              "kind": "person",
+              "key": "visitor",
+              "state": "present"
+            }
+          ]
+        },
+        {
+          "timestamp": "2026-01-02T00:06:00+00:00",
+          "arrival": "2026-01-02T00:06:00.030000+00:00",
+          "caption": "person visitor present",
+          "entities": [
+            {
+              "kind": "person",
+              "key": "visitor",
+              "state": "present"
+            }
+          ]
+        },
+        {
+          "timestamp": "2026-01-02T00:07:00+00:00",
+          "arrival": "2026-01-02T00:07:00.030000+00:00",
+          "caption": "person visitor present",
+          "entities": [
+            {
+              "kind": "person",
+              "key": "visitor",
+              "state": "present"
+            }
+          ]
+        },
+        {
+          "timestamp": "2026-01-02T00:08:00+00:00",
+          "arrival": "2026-01-02T00:08:00.030000+00:00",
+          "caption": "person visitor present",
+          "entities": [
+            {
+              "kind": "person",
+              "key": "visitor",
+              "state": "present"
+            }
+          ]
+        },
+        {
+          "timestamp": "2026-01-02T00:09:00+00:00",
+          "arrival": "2026-01-02T00:09:00.030000+00:00",
+          "caption": "person visitor present",
+          "entities": [
+            {
+              "kind": "person",
+              "key": "visitor",
+              "state": "present"
+            }
+          ]
+        },
+        {
+          "timestamp": "2026-01-02T00:10:00+00:00",
+          "arrival": "2026-01-02T00:10:00.030000+00:00",
+          "caption": "person visitor present",
+          "entities": [
+            {
+              "kind": "person",
+              "key": "visitor",
+              "state": "present"
+            }
+          ]
+        },
+        {
+          "timestamp": "2026-01-02T00:11:00+00:00",
+          "arrival": "2026-01-02T00:11:00.030000+00:00",
+          "caption": "person visitor present",
+          "entities": [
+            {
+              "kind": "person",
+              "key": "visitor",
+              "state": "present"
+            }
+          ]
+        }
+      ],
+      "telemetry": [
+        {
+          "timestamp": "2026-01-02T00:06:00+00:00",
+          "arrival": "2026-01-02T00:06:00.289000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:01:00+00:00",
+          "arrival": "2026-01-02T00:01:00.537000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:05:00+00:00",
+          "arrival": "2026-01-02T00:05:00.575000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:07:00+00:00",
+          "arrival": "2026-01-02T00:07:00.215000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:10:00+00:00",
+          "arrival": "2026-01-02T00:10:00.426000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:04:00+00:00",
+          "arrival": "2026-01-02T00:04:00.517000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:00:00+00:00",
+          "arrival": "2026-01-02T00:00:00.450000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:08:00+00:00",
+          "arrival": "2026-01-02T00:08:00.478000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:02:00+00:00",
+          "arrival": "2026-01-02T00:02:00.333000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:11:00+00:00",
+          "arrival": "2026-01-02T00:11:00.560000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:03:00+00:00",
+          "arrival": "2026-01-02T00:03:00.243000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:09:00+00:00",
+          "arrival": "2026-01-02T00:09:00.636000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        }
+      ],
+      "expected": [
+        {
+          "kind": "loiter",
+          "entity": "visitor",
+          "opened_index": 6,
+          "severity": "CRITICAL"
+        }
+      ],
+      "queries": [
+        {
+          "question": "after hours dwell",
+          "relevant_indices": [
+            6,
+            10
+          ],
+          "abstain": false
+        }
+      ]
+    },
+    {
+      "id": "unscheduled-entry",
+      "negative_control": false,
+      "night_control": false,
+      "frames": [
+        {
+          "timestamp": "2026-01-02T00:00:00+00:00",
+          "arrival": "2026-01-02T00:00:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        },
+        {
+          "timestamp": "2026-01-02T00:01:00+00:00",
+          "arrival": "2026-01-02T00:01:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        },
+        {
+          "timestamp": "2026-01-02T00:02:00+00:00",
+          "arrival": "2026-01-02T00:02:00.030000+00:00",
+          "caption": "vehicle van entry",
+          "entities": [
+            {
+              "kind": "vehicle",
+              "key": "van",
+              "state": "entry",
+              "authorized": false
+            }
+          ]
+        },
+        {
+          "timestamp": "2026-01-02T00:03:00+00:00",
+          "arrival": "2026-01-02T00:03:00.030000+00:00",
+          "caption": "vehicle van entry",
+          "entities": [
+            {
+              "kind": "vehicle",
+              "key": "van",
+              "state": "entry",
+              "authorized": false
+            }
+          ]
+        },
+        {
+          "timestamp": "2026-01-02T00:04:00+00:00",
+          "arrival": "2026-01-02T00:04:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        },
+        {
+          "timestamp": "2026-01-02T00:05:00+00:00",
+          "arrival": "2026-01-02T00:05:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        }
+      ],
+      "telemetry": [
+        {
+          "timestamp": "2026-01-02T00:03:00+00:00",
+          "arrival": "2026-01-02T00:03:00.145000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:04:00+00:00",
+          "arrival": "2026-01-02T00:04:00.093000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:00:00+00:00",
+          "arrival": "2026-01-02T00:00:00.627000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:01:00+00:00",
+          "arrival": "2026-01-02T00:01:00.424000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:02:00+00:00",
+          "arrival": "2026-01-02T00:02:00.133000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:05:00+00:00",
+          "arrival": "2026-01-02T00:05:00.590000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        }
+      ],
+      "expected": [
+        {
+          "kind": "unauthorized",
+          "entity": "van",
+          "opened_index": 2,
+          "severity": "WARNING"
+        }
+      ],
+      "queries": [
+        {
+          "question": "unscheduled vehicle",
+          "relevant_indices": [
+            2
+          ],
+          "abstain": false
+        }
+      ]
+    },
+    {
+      "id": "gate-open",
+      "negative_control": false,
+      "night_control": false,
+      "frames": [
+        {
+          "timestamp": "2026-01-02T00:00:00+00:00",
+          "arrival": "2026-01-02T00:00:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        },
+        {
+          "timestamp": "2026-01-02T00:01:00+00:00",
+          "arrival": "2026-01-02T00:01:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        },
+        {
+          "timestamp": "2026-01-02T00:02:00+00:00",
+          "arrival": "2026-01-02T00:02:00.030000+00:00",
+          "caption": "gate main open",
+          "entities": [
+            {
+              "kind": "gate",
+              "key": "main",
+              "state": "open"
+            }
+          ]
+        },
+        {
+          "timestamp": "2026-01-02T00:03:00+00:00",
+          "arrival": "2026-01-02T00:03:00.030000+00:00",
+          "caption": "gate main open",
+          "entities": [
+            {
+              "kind": "gate",
+              "key": "main",
+              "state": "open"
+            }
+          ]
+        },
+        {
+          "timestamp": "2026-01-02T00:04:00+00:00",
+          "arrival": "2026-01-02T00:04:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        },
+        {
+          "timestamp": "2026-01-02T00:05:00+00:00",
+          "arrival": "2026-01-02T00:05:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        }
+      ],
+      "telemetry": [
+        {
+          "timestamp": "2026-01-02T00:05:00+00:00",
+          "arrival": "2026-01-02T00:05:00.573000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:00:00+00:00",
+          "arrival": "2026-01-02T00:00:00.117000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:02:00+00:00",
+          "arrival": "2026-01-02T00:02:00.268000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:03:00+00:00",
+          "arrival": "2026-01-02T00:03:00.622000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:01:00+00:00",
+          "arrival": "2026-01-02T00:01:00.126000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:04:00+00:00",
+          "arrival": "2026-01-02T00:04:00.476000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        }
+      ],
+      "expected": [
+        {
+          "kind": "open_gate",
+          "entity": "main",
+          "opened_index": 2,
+          "severity": "WARNING"
+        }
+      ],
+      "queries": [
+        {
+          "question": "open gate",
+          "relevant_indices": [
+            2
+          ],
+          "abstain": false
+        }
+      ]
+    },
+    {
+      "id": "battery-low",
+      "negative_control": false,
+      "night_control": false,
+      "frames": [
+        {
+          "timestamp": "2026-01-02T00:00:00+00:00",
+          "arrival": "2026-01-02T00:00:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        },
+        {
+          "timestamp": "2026-01-02T00:01:00+00:00",
+          "arrival": "2026-01-02T00:01:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        },
+        {
+          "timestamp": "2026-01-02T00:02:00+00:00",
+          "arrival": "2026-01-02T00:02:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        },
+        {
+          "timestamp": "2026-01-02T00:03:00+00:00",
+          "arrival": "2026-01-02T00:03:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        },
+        {
+          "timestamp": "2026-01-02T00:04:00+00:00",
+          "arrival": "2026-01-02T00:04:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        },
+        {
+          "timestamp": "2026-01-02T00:05:00+00:00",
+          "arrival": "2026-01-02T00:05:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        }
+      ],
+      "telemetry": [
+        {
+          "timestamp": "2026-01-02T00:03:00+00:00",
+          "arrival": "2026-01-02T00:03:00.212000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 22,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:02:00+00:00",
+          "arrival": "2026-01-02T00:02:00.326000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 23,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:01:00+00:00",
+          "arrival": "2026-01-02T00:01:00.449000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:05:00+00:00",
+          "arrival": "2026-01-02T00:05:00.205000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:04:00+00:00",
+          "arrival": "2026-01-02T00:04:00.134000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:00:00+00:00",
+          "arrival": "2026-01-02T00:00:00.501000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        }
+      ],
+      "expected": [
+        {
+          "kind": "safety_fault",
+          "entity": "drone",
+          "opened_index": 2,
+          "severity": "WARNING"
+        }
+      ],
+      "queries": [
+        {
+          "question": "battery fault",
+          "relevant_indices": [
+            2
+          ],
+          "abstain": false
+        }
+      ]
+    },
+    {
+      "id": "wind-sustained",
+      "negative_control": false,
+      "night_control": false,
+      "frames": [
+        {
+          "timestamp": "2026-01-02T00:00:00+00:00",
+          "arrival": "2026-01-02T00:00:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        },
+        {
+          "timestamp": "2026-01-02T00:01:00+00:00",
+          "arrival": "2026-01-02T00:01:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        },
+        {
+          "timestamp": "2026-01-02T00:02:00+00:00",
+          "arrival": "2026-01-02T00:02:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        },
+        {
+          "timestamp": "2026-01-02T00:03:00+00:00",
+          "arrival": "2026-01-02T00:03:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        },
+        {
+          "timestamp": "2026-01-02T00:04:00+00:00",
+          "arrival": "2026-01-02T00:04:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        },
+        {
+          "timestamp": "2026-01-02T00:05:00+00:00",
+          "arrival": "2026-01-02T00:05:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        }
+      ],
+      "telemetry": [
+        {
+          "timestamp": "2026-01-02T00:03:00+00:00",
+          "arrival": "2026-01-02T00:03:00.321000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 13,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:01:00+00:00",
+          "arrival": "2026-01-02T00:01:00.550000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:00:00+00:00",
+          "arrival": "2026-01-02T00:00:00.299000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:02:00+00:00",
+          "arrival": "2026-01-02T00:02:00.361000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 13,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:04:00+00:00",
+          "arrival": "2026-01-02T00:04:00.145000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 13,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:05:00+00:00",
+          "arrival": "2026-01-02T00:05:00.099000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        }
+      ],
+      "expected": [
+        {
+          "kind": "safety_fault",
+          "entity": "drone",
+          "opened_index": 3,
+          "severity": "WARNING"
+        }
+      ],
+      "queries": [
+        {
+          "question": "high wind",
+          "relevant_indices": [
+            3
+          ],
+          "abstain": false
+        }
+      ]
+    },
+    {
+      "id": "repeat-entries",
+      "negative_control": false,
+      "night_control": false,
+      "frames": [
+        {
+          "timestamp": "2026-01-02T00:00:00+00:00",
+          "arrival": "2026-01-02T00:00:00.030000+00:00",
+          "caption": "vehicle v entry",
+          "entities": [
+            {
+              "kind": "vehicle",
+              "key": "v",
+              "state": "entry",
+              "authorized": true
+            }
+          ]
+        },
+        {
+          "timestamp": "2026-01-02T00:01:00+00:00",
+          "arrival": "2026-01-02T00:01:00.030000+00:00",
+          "caption": "vehicle v entry",
+          "entities": [
+            {
+              "kind": "vehicle",
+              "key": "v",
+              "state": "entry",
+              "authorized": true
+            }
+          ]
+        },
+        {
+          "timestamp": "2026-01-02T00:02:00+00:00",
+          "arrival": "2026-01-02T00:02:00.030000+00:00",
+          "caption": "vehicle v exit",
+          "entities": [
+            {
+              "kind": "vehicle",
+              "key": "v",
+              "state": "exit"
+            }
+          ]
+        },
+        {
+          "timestamp": "2026-01-02T00:03:00+00:00",
+          "arrival": "2026-01-02T00:03:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        },
+        {
+          "timestamp": "2026-01-02T00:04:00+00:00",
+          "arrival": "2026-01-02T00:04:00.030000+00:00",
+          "caption": "vehicle v entry",
+          "entities": [
+            {
+              "kind": "vehicle",
+              "key": "v",
+              "state": "entry",
+              "authorized": true
+            }
+          ]
+        },
+        {
+          "timestamp": "2026-01-02T00:05:00+00:00",
+          "arrival": "2026-01-02T00:05:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        }
+      ],
+      "telemetry": [
+        {
+          "timestamp": "2026-01-02T00:05:00+00:00",
+          "arrival": "2026-01-02T00:05:00.285000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:04:00+00:00",
+          "arrival": "2026-01-02T00:04:00.195000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:02:00+00:00",
+          "arrival": "2026-01-02T00:02:00.209000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:01:00+00:00",
+          "arrival": "2026-01-02T00:01:00.391000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:00:00+00:00",
+          "arrival": "2026-01-02T00:00:00.294000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:03:00+00:00",
+          "arrival": "2026-01-02T00:03:00.263000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        }
+      ],
+      "expected": [
+        {
+          "kind": "repeat_visit",
+          "entity": "v",
+          "opened_index": 4,
+          "severity": "INFO"
+        }
+      ],
+      "queries": [
+        {
+          "question": "repeat vehicle visit",
+          "relevant_indices": [
+            4
+          ],
+          "abstain": false
+        }
+      ]
+    },
+    {
+      "id": "late-pose",
+      "negative_control": false,
+      "night_control": false,
+      "frames": [
+        {
+          "timestamp": "2026-01-02T00:00:00+00:00",
+          "arrival": "2026-01-02T00:00:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        },
+        {
+          "timestamp": "2026-01-02T00:01:00+00:00",
+          "arrival": "2026-01-02T00:01:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        },
+        {
+          "timestamp": "2026-01-02T00:02:00+00:00",
+          "arrival": "2026-01-02T00:02:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        },
+        {
+          "timestamp": "2026-01-02T00:03:00+00:00",
+          "arrival": "2026-01-02T00:03:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        },
+        {
+          "timestamp": "2026-01-02T00:04:00+00:00",
+          "arrival": "2026-01-02T00:04:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        },
+        {
+          "timestamp": "2026-01-02T00:05:00+00:00",
+          "arrival": "2026-01-02T00:05:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        }
+      ],
+      "telemetry": [
+        {
+          "timestamp": "2026-01-02T00:02:00+00:00",
+          "arrival": "2026-01-02T00:02:06+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:03:00+00:00",
+          "arrival": "2026-01-02T00:03:06+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:01:00+00:00",
+          "arrival": "2026-01-02T00:01:00.283000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:05:00+00:00",
+          "arrival": "2026-01-02T00:05:00.590000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:00:00+00:00",
+          "arrival": "2026-01-02T00:00:00.349000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:04:00+00:00",
+          "arrival": "2026-01-02T00:04:00.513000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        }
+      ],
+      "expected": [
+        {
+          "kind": "telemetry",
+          "entity": "drone",
+          "opened_index": 2,
+          "severity": "WARNING"
+        }
+      ],
+      "queries": [
+        {
+          "question": "telemetry outage",
+          "relevant_indices": [
+            2
+          ],
+          "abstain": false
+        }
+      ]
+    },
+    {
+      "id": "dwell-interruption",
+      "negative_control": false,
+      "night_control": false,
+      "frames": [
+        {
+          "timestamp": "2026-01-02T00:00:00+00:00",
+          "arrival": "2026-01-02T00:00:00.030000+00:00",
+          "caption": "person visitor present",
+          "entities": [
+            {
+              "kind": "person",
+              "key": "visitor",
+              "state": "present"
+            }
+          ]
+        },
+        {
+          "timestamp": "2026-01-02T00:01:00+00:00",
+          "arrival": "2026-01-02T00:01:00.030000+00:00",
+          "caption": "person visitor present",
+          "entities": [
+            {
+              "kind": "person",
+              "key": "visitor",
+              "state": "present"
+            }
+          ]
+        },
+        {
+          "timestamp": "2026-01-02T00:02:00+00:00",
+          "arrival": "2026-01-02T00:02:00.030000+00:00",
+          "caption": "person visitor present",
+          "entities": [
+            {
+              "kind": "person",
+              "key": "visitor",
+              "state": "present"
+            }
+          ]
+        },
+        {
+          "timestamp": "2026-01-02T00:03:00+00:00",
+          "arrival": "2026-01-02T00:03:00.030000+00:00",
+          "caption": "person visitor present",
+          "entities": [
+            {
+              "kind": "person",
+              "key": "visitor",
+              "state": "present"
+            }
+          ]
+        },
+        {
+          "timestamp": "2026-01-02T00:04:00+00:00",
+          "arrival": "2026-01-02T00:04:00.030000+00:00",
+          "caption": "person visitor present",
+          "entities": [
+            {
+              "kind": "person",
+              "key": "visitor",
+              "state": "present"
+            }
+          ]
+        },
+        {
+          "timestamp": "2026-01-02T00:05:00+00:00",
+          "arrival": "2026-01-02T00:05:00.030000+00:00",
+          "caption": "person visitor present",
+          "entities": [
+            {
+              "kind": "person",
+              "key": "visitor",
+              "state": "present"
+            }
+          ]
+        },
+        {
+          "timestamp": "2026-01-02T00:06:00+00:00",
+          "arrival": "2026-01-02T00:06:00.030000+00:00",
+          "caption": "person visitor present",
+          "entities": [
+            {
+              "kind": "person",
+              "key": "visitor",
+              "state": "present"
+            }
+          ]
+        },
+        {
+          "timestamp": "2026-01-02T00:07:00+00:00",
+          "arrival": "2026-01-02T00:07:00.030000+00:00",
+          "caption": "person visitor present",
+          "entities": [
+            {
+              "kind": "person",
+              "key": "visitor",
+              "state": "present"
+            }
+          ]
+        }
+      ],
+      "telemetry": [
+        {
+          "timestamp": "2026-01-02T00:05:00+00:00",
+          "arrival": "2026-01-02T00:05:00.512000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:07:00+00:00",
+          "arrival": "2026-01-02T00:07:00.213000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:06:00+00:00",
+          "arrival": "2026-01-02T00:06:00.585000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:03:00+00:00",
+          "arrival": "2026-01-02T00:03:06+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:02:00+00:00",
+          "arrival": "2026-01-02T00:02:00.195000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:01:00+00:00",
+          "arrival": "2026-01-02T00:01:00.622000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:04:00+00:00",
+          "arrival": "2026-01-02T00:04:00.443000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:00:00+00:00",
+          "arrival": "2026-01-02T00:00:00.085000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        }
+      ],
+      "expected": [
+        {
+          "kind": "telemetry",
+          "entity": "drone",
+          "opened_index": 3,
+          "severity": "WARNING"
+        }
+      ],
+      "queries": [
+        {
+          "question": "loitering",
+          "relevant_indices": [],
+          "abstain": true
+        }
+      ]
+    },
+    {
+      "id": "caption-tag",
+      "negative_control": false,
+      "night_control": false,
+      "frames": [
+        {
+          "timestamp": "2026-01-02T00:00:00+00:00",
+          "arrival": "2026-01-02T00:00:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        },
+        {
+          "timestamp": "2026-01-02T00:01:00+00:00",
+          "arrival": "2026-01-02T00:01:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        },
+        {
+          "timestamp": "2026-01-02T00:02:00+00:00",
+          "arrival": "2026-01-02T00:02:00.030000+00:00",
+          "caption": "[entity kind=hazard key=tag-smoke state=smoke] visible synthetic smoke",
+          "entities": []
+        },
+        {
+          "timestamp": "2026-01-02T00:03:00+00:00",
+          "arrival": "2026-01-02T00:03:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        },
+        {
+          "timestamp": "2026-01-02T00:04:00+00:00",
+          "arrival": "2026-01-02T00:04:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        },
+        {
+          "timestamp": "2026-01-02T00:05:00+00:00",
+          "arrival": "2026-01-02T00:05:00.030000+00:00",
+          "caption": "No encoded entity observation",
+          "entities": []
+        }
+      ],
+      "telemetry": [
+        {
+          "timestamp": "2026-01-02T00:05:00+00:00",
+          "arrival": "2026-01-02T00:05:00.303000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:01:00+00:00",
+          "arrival": "2026-01-02T00:01:00.464000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:02:00+00:00",
+          "arrival": "2026-01-02T00:02:00.317000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:03:00+00:00",
+          "arrival": "2026-01-02T00:03:00.357000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:00:00+00:00",
+          "arrival": "2026-01-02T00:00:00.182000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        },
+        {
+          "timestamp": "2026-01-02T00:04:00+00:00",
+          "arrival": "2026-01-02T00:04:00.592000+00:00",
+          "latitude": 20.0005,
+          "longitude": 85.0005,
+          "altitude": 35,
+          "battery": 80,
+          "wind": 4,
+          "iso": 400
+        }
+      ],
+      "expected": [
+        {
+          "kind": "hazard",
+          "entity": "tag-smoke",
+          "opened_index": 2,
+          "severity": "EMERGENCY"
+        }
+      ],
+      "queries": [
+        {
+          "question": "smoke",
+          "relevant_indices": [
+            2
+          ],
+          "abstain": false
+        }
+      ]
+    }
+  ]
+}

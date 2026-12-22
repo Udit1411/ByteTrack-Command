@@ -1,0 +1,15 @@
+PASS all 64 frames, 8 episodes
+PASS routine 8 frames, 1 episodes
+PASS loiter 8 frames, 1 episodes
+PASS escalation 13 frames, 1 episodes
+PASS breach 8 frames, 1 episodes
+PASS hazard 8 frames, 1 episodes
+PASS vehicle 8 frames, 1 episodes
+PASS gate 8 frames, 1 episodes
+PASS fault 8 frames, 1 episodes
+PASS wind 8 frames, 1 episodes
+PASS outage 8 frames, 1 episodes
+PASS daytime 8 frames, 0 episodes
+Python parity: 157 frames, 18 incident episodes
+PASS dynamic decisions, stale revision rejection, session recovery, scope, frame citations, time, object, no evidence, repeated visits, tab isolation and safety deduplication
+PASS entry counts with evidence, zone and colour filters, unknown vehicle type abstention, conflicting and out-of-order telemetry

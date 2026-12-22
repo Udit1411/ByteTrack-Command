@@ -1,0 +1,7 @@
+1
+00:00:00,000 --> 00:00:01,000
+latitude=20.0005 longitude=85.0005 altitude=35 battery=90 wind=4 iso=400 arrival_delay_ms=200
+
+2
+00:01:00,000 --> 00:01:01,000
+latitude=20.0005 longitude=85.0005 altitude=35 battery=89 wind=4 iso=400 arrival_delay_ms=200

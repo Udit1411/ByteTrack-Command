@@ -1,0 +1,13 @@
+test_camera_projection (test_lab.LabTests.test_camera_projection) ... ok
+test_hazards_and_routine (test_lab.LabTests.test_hazards_and_routine) ... ok
+test_index (test_lab.LabTests.test_index) ... ok
+test_low_cannot_initialize (test_lab.LabTests.test_low_cannot_initialize) ... ok
+test_model_nontrivial (test_lab.LabTests.test_model_nontrivial) ... ok
+test_pose_outage (test_lab.LabTests.test_pose_outage) ... ok
+test_refresh (test_lab.LabTests.test_refresh) ... ok
+test_two_stage_recovery (test_lab.LabTests.test_two_stage_recovery) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 4.695s
+
+OK

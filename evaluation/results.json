@@ -1,0 +1,1002 @@
+{
+  "seed": 4126,
+  "cases": [
+    {
+      "id": "breach-0",
+      "frames": 6,
+      "expected": [
+        {
+          "kind": "breach",
+          "entity": "intruder-0",
+          "opened_index": 1,
+          "severity": "CRITICAL"
+        }
+      ],
+      "actual": [
+        {
+          "kind": "breach",
+          "entity": "intruder-0",
+          "opened_index": 1,
+          "severity": "CRITICAL"
+        }
+      ],
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "warning_false_alarms": 0
+    },
+    {
+      "id": "breach-1",
+      "frames": 6,
+      "expected": [
+        {
+          "kind": "breach",
+          "entity": "intruder-1",
+          "opened_index": 2,
+          "severity": "CRITICAL"
+        }
+      ],
+      "actual": [
+        {
+          "kind": "breach",
+          "entity": "intruder-1",
+          "opened_index": 2,
+          "severity": "CRITICAL"
+        }
+      ],
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "warning_false_alarms": 0
+    },
+    {
+      "id": "breach-2",
+      "frames": 6,
+      "expected": [
+        {
+          "kind": "breach",
+          "entity": "intruder-2",
+          "opened_index": 3,
+          "severity": "CRITICAL"
+        }
+      ],
+      "actual": [
+        {
+          "kind": "breach",
+          "entity": "intruder-2",
+          "opened_index": 3,
+          "severity": "CRITICAL"
+        }
+      ],
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "warning_false_alarms": 0
+    },
+    {
+      "id": "breach-3",
+      "frames": 6,
+      "expected": [
+        {
+          "kind": "breach",
+          "entity": "intruder-3",
+          "opened_index": 1,
+          "severity": "CRITICAL"
+        }
+      ],
+      "actual": [
+        {
+          "kind": "breach",
+          "entity": "intruder-3",
+          "opened_index": 1,
+          "severity": "CRITICAL"
+        }
+      ],
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "warning_false_alarms": 0
+    },
+    {
+      "id": "breach-4",
+      "frames": 6,
+      "expected": [
+        {
+          "kind": "breach",
+          "entity": "intruder-4",
+          "opened_index": 2,
+          "severity": "CRITICAL"
+        }
+      ],
+      "actual": [
+        {
+          "kind": "breach",
+          "entity": "intruder-4",
+          "opened_index": 2,
+          "severity": "CRITICAL"
+        }
+      ],
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "warning_false_alarms": 0
+    },
+    {
+      "id": "breach-5",
+      "frames": 6,
+      "expected": [
+        {
+          "kind": "breach",
+          "entity": "intruder-5",
+          "opened_index": 3,
+          "severity": "CRITICAL"
+        }
+      ],
+      "actual": [
+        {
+          "kind": "breach",
+          "entity": "intruder-5",
+          "opened_index": 3,
+          "severity": "CRITICAL"
+        }
+      ],
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "warning_false_alarms": 0
+    },
+    {
+      "id": "hazard-0",
+      "frames": 6,
+      "expected": [
+        {
+          "kind": "hazard",
+          "entity": "hazard-0",
+          "opened_index": 1,
+          "severity": "EMERGENCY"
+        }
+      ],
+      "actual": [
+        {
+          "kind": "hazard",
+          "entity": "hazard-0",
+          "opened_index": 1,
+          "severity": "EMERGENCY"
+        }
+      ],
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "warning_false_alarms": 0
+    },
+    {
+      "id": "hazard-1",
+      "frames": 6,
+      "expected": [
+        {
+          "kind": "hazard",
+          "entity": "hazard-1",
+          "opened_index": 2,
+          "severity": "EMERGENCY"
+        }
+      ],
+      "actual": [
+        {
+          "kind": "hazard",
+          "entity": "hazard-1",
+          "opened_index": 2,
+          "severity": "EMERGENCY"
+        }
+      ],
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "warning_false_alarms": 0
+    },
+    {
+      "id": "hazard-2",
+      "frames": 6,
+      "expected": [
+        {
+          "kind": "hazard",
+          "entity": "hazard-2",
+          "opened_index": 3,
+          "severity": "EMERGENCY"
+        }
+      ],
+      "actual": [
+        {
+          "kind": "hazard",
+          "entity": "hazard-2",
+          "opened_index": 3,
+          "severity": "EMERGENCY"
+        }
+      ],
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "warning_false_alarms": 0
+    },
+    {
+      "id": "hazard-3",
+      "frames": 6,
+      "expected": [
+        {
+          "kind": "hazard",
+          "entity": "hazard-3",
+          "opened_index": 1,
+          "severity": "EMERGENCY"
+        }
+      ],
+      "actual": [
+        {
+          "kind": "hazard",
+          "entity": "hazard-3",
+          "opened_index": 1,
+          "severity": "EMERGENCY"
+        }
+      ],
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "warning_false_alarms": 0
+    },
+    {
+      "id": "hazard-4",
+      "frames": 6,
+      "expected": [
+        {
+          "kind": "hazard",
+          "entity": "hazard-4",
+          "opened_index": 2,
+          "severity": "EMERGENCY"
+        }
+      ],
+      "actual": [
+        {
+          "kind": "hazard",
+          "entity": "hazard-4",
+          "opened_index": 2,
+          "severity": "EMERGENCY"
+        }
+      ],
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "warning_false_alarms": 0
+    },
+    {
+      "id": "hazard-5",
+      "frames": 6,
+      "expected": [
+        {
+          "kind": "hazard",
+          "entity": "hazard-5",
+          "opened_index": 3,
+          "severity": "EMERGENCY"
+        },
+        {
+          "kind": "telemetry",
+          "entity": "drone",
+          "opened_index": 3,
+          "severity": "WARNING"
+        }
+      ],
+      "actual": [
+        {
+          "kind": "hazard",
+          "entity": "hazard-5",
+          "opened_index": 3,
+          "severity": "EMERGENCY"
+        },
+        {
+          "kind": "telemetry",
+          "entity": "drone",
+          "opened_index": 3,
+          "severity": "WARNING"
+        }
+      ],
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "warning_false_alarms": 0
+    },
+    {
+      "id": "negative-empty",
+      "frames": 8,
+      "expected": [],
+      "actual": [],
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "warning_false_alarms": 0
+    },
+    {
+      "id": "negative-authorized",
+      "frames": 6,
+      "expected": [],
+      "actual": [],
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "warning_false_alarms": 0
+    },
+    {
+      "id": "negative-daytime-person",
+      "frames": 8,
+      "expected": [],
+      "actual": [],
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "warning_false_alarms": 0
+    },
+    {
+      "id": "negative-short-dwell",
+      "frames": 8,
+      "expected": [],
+      "actual": [],
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "warning_false_alarms": 0
+    },
+    {
+      "id": "negative-gate-closed",
+      "frames": 8,
+      "expected": [],
+      "actual": [],
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "warning_false_alarms": 0
+    },
+    {
+      "id": "negative-single-gust",
+      "frames": 8,
+      "expected": [],
+      "actual": [],
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "warning_false_alarms": 0
+    },
+    {
+      "id": "negative-threshold",
+      "frames": 8,
+      "expected": [],
+      "actual": [],
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "warning_false_alarms": 0
+    },
+    {
+      "id": "negative-yard-dwell",
+      "frames": 8,
+      "expected": [],
+      "actual": [],
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "warning_false_alarms": 0
+    },
+    {
+      "id": "loiter",
+      "frames": 7,
+      "expected": [
+        {
+          "kind": "loiter",
+          "entity": "visitor",
+          "opened_index": 6,
+          "severity": "WARNING"
+        }
+      ],
+      "actual": [
+        {
+          "kind": "loiter",
+          "entity": "visitor",
+          "opened_index": 6,
+          "severity": "WARNING"
+        }
+      ],
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "warning_false_alarms": 0
+    },
+    {
+      "id": "loiter-escalation",
+      "frames": 12,
+      "expected": [
+        {
+          "kind": "loiter",
+          "entity": "visitor",
+          "opened_index": 6,
+          "severity": "CRITICAL"
+        }
+      ],
+      "actual": [
+        {
+          "kind": "loiter",
+          "entity": "visitor",
+          "opened_index": 6,
+          "severity": "CRITICAL"
+        }
+      ],
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "warning_false_alarms": 0
+    },
+    {
+      "id": "unscheduled-entry",
+      "frames": 6,
+      "expected": [
+        {
+          "kind": "unauthorized",
+          "entity": "van",
+          "opened_index": 2,
+          "severity": "WARNING"
+        }
+      ],
+      "actual": [
+        {
+          "kind": "unauthorized",
+          "entity": "van",
+          "opened_index": 2,
+          "severity": "WARNING"
+        }
+      ],
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "warning_false_alarms": 0
+    },
+    {
+      "id": "gate-open",
+      "frames": 6,
+      "expected": [
+        {
+          "kind": "open_gate",
+          "entity": "main",
+          "opened_index": 2,
+          "severity": "WARNING"
+        }
+      ],
+      "actual": [
+        {
+          "kind": "open_gate",
+          "entity": "main",
+          "opened_index": 2,
+          "severity": "WARNING"
+        }
+      ],
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "warning_false_alarms": 0
+    },
+    {
+      "id": "battery-low",
+      "frames": 6,
+      "expected": [
+        {
+          "kind": "safety_fault",
+          "entity": "drone",
+          "opened_index": 2,
+          "severity": "WARNING"
+        }
+      ],
+      "actual": [
+        {
+          "kind": "safety_fault",
+          "entity": "drone",
+          "opened_index": 2,
+          "severity": "WARNING"
+        }
+      ],
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "warning_false_alarms": 0
+    },
+    {
+      "id": "wind-sustained",
+      "frames": 6,
+      "expected": [
+        {
+          "kind": "safety_fault",
+          "entity": "drone",
+          "opened_index": 3,
+          "severity": "WARNING"
+        }
+      ],
+      "actual": [
+        {
+          "kind": "safety_fault",
+          "entity": "drone",
+          "opened_index": 3,
+          "severity": "WARNING"
+        }
+      ],
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "warning_false_alarms": 0
+    },
+    {
+      "id": "repeat-entries",
+      "frames": 6,
+      "expected": [
+        {
+          "kind": "repeat_visit",
+          "entity": "v",
+          "opened_index": 4,
+          "severity": "INFO"
+        }
+      ],
+      "actual": [
+        {
+          "kind": "repeat_visit",
+          "entity": "v",
+          "opened_index": 4,
+          "severity": "INFO"
+        }
+      ],
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "warning_false_alarms": 0
+    },
+    {
+      "id": "late-pose",
+      "frames": 6,
+      "expected": [
+        {
+          "kind": "telemetry",
+          "entity": "drone",
+          "opened_index": 2,
+          "severity": "WARNING"
+        }
+      ],
+      "actual": [
+        {
+          "kind": "telemetry",
+          "entity": "drone",
+          "opened_index": 2,
+          "severity": "WARNING"
+        }
+      ],
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "warning_false_alarms": 0
+    },
+    {
+      "id": "dwell-interruption",
+      "frames": 8,
+      "expected": [
+        {
+          "kind": "telemetry",
+          "entity": "drone",
+          "opened_index": 3,
+          "severity": "WARNING"
+        }
+      ],
+      "actual": [
+        {
+          "kind": "telemetry",
+          "entity": "drone",
+          "opened_index": 3,
+          "severity": "WARNING"
+        }
+      ],
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "warning_false_alarms": 0
+    },
+    {
+      "id": "caption-tag",
+      "frames": 6,
+      "expected": [
+        {
+          "kind": "hazard",
+          "entity": "tag-smoke",
+          "opened_index": 2,
+          "severity": "EMERGENCY"
+        }
+      ],
+      "actual": [
+        {
+          "kind": "hazard",
+          "entity": "tag-smoke",
+          "opened_index": 2,
+          "severity": "EMERGENCY"
+        }
+      ],
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "warning_false_alarms": 0
+    }
+  ],
+  "query_results": [
+    {
+      "case": "breach-0",
+      "question": "perimeter breach",
+      "expected_indices": [
+        1
+      ],
+      "returned_indices": [
+        1
+      ],
+      "mode": "incident",
+      "pass": true
+    },
+    {
+      "case": "breach-1",
+      "question": "perimeter breach",
+      "expected_indices": [
+        2
+      ],
+      "returned_indices": [
+        2
+      ],
+      "mode": "incident",
+      "pass": true
+    },
+    {
+      "case": "breach-2",
+      "question": "perimeter breach",
+      "expected_indices": [
+        3
+      ],
+      "returned_indices": [
+        3
+      ],
+      "mode": "incident",
+      "pass": true
+    },
+    {
+      "case": "breach-3",
+      "question": "perimeter breach",
+      "expected_indices": [
+        1
+      ],
+      "returned_indices": [
+        1
+      ],
+      "mode": "incident",
+      "pass": true
+    },
+    {
+      "case": "breach-4",
+      "question": "perimeter breach",
+      "expected_indices": [
+        2
+      ],
+      "returned_indices": [
+        2
+      ],
+      "mode": "incident",
+      "pass": true
+    },
+    {
+      "case": "breach-5",
+      "question": "perimeter breach",
+      "expected_indices": [
+        3
+      ],
+      "returned_indices": [
+        3
+      ],
+      "mode": "incident",
+      "pass": true
+    },
+    {
+      "case": "hazard-0",
+      "question": "hazard",
+      "expected_indices": [
+        1
+      ],
+      "returned_indices": [
+        1
+      ],
+      "mode": "incident",
+      "pass": true
+    },
+    {
+      "case": "hazard-1",
+      "question": "hazard",
+      "expected_indices": [
+        2
+      ],
+      "returned_indices": [
+        2
+      ],
+      "mode": "incident",
+      "pass": true
+    },
+    {
+      "case": "hazard-2",
+      "question": "hazard",
+      "expected_indices": [
+        3
+      ],
+      "returned_indices": [
+        3
+      ],
+      "mode": "incident",
+      "pass": true
+    },
+    {
+      "case": "hazard-3",
+      "question": "hazard",
+      "expected_indices": [
+        1
+      ],
+      "returned_indices": [
+        1
+      ],
+      "mode": "incident",
+      "pass": true
+    },
+    {
+      "case": "hazard-4",
+      "question": "hazard",
+      "expected_indices": [
+        2
+      ],
+      "returned_indices": [
+        2
+      ],
+      "mode": "incident",
+      "pass": true
+    },
+    {
+      "case": "hazard-5",
+      "question": "hazard",
+      "expected_indices": [
+        3
+      ],
+      "returned_indices": [
+        3
+      ],
+      "mode": "incident",
+      "pass": true
+    },
+    {
+      "case": "negative-empty",
+      "question": "smoke",
+      "expected_indices": [],
+      "returned_indices": [],
+      "mode": "abstain",
+      "pass": true
+    },
+    {
+      "case": "negative-authorized",
+      "question": "unauthorized vehicle",
+      "expected_indices": [],
+      "returned_indices": [],
+      "mode": "abstain",
+      "pass": true
+    },
+    {
+      "case": "loiter",
+      "question": "when was loitering",
+      "expected_indices": [
+        6
+      ],
+      "returned_indices": [
+        6
+      ],
+      "mode": "incident",
+      "pass": true
+    },
+    {
+      "case": "loiter-escalation",
+      "question": "after hours dwell",
+      "expected_indices": [
+        6,
+        10
+      ],
+      "returned_indices": [
+        6,
+        10
+      ],
+      "mode": "incident",
+      "pass": true
+    },
+    {
+      "case": "unscheduled-entry",
+      "question": "unscheduled vehicle",
+      "expected_indices": [
+        2
+      ],
+      "returned_indices": [
+        2
+      ],
+      "mode": "incident",
+      "pass": true
+    },
+    {
+      "case": "gate-open",
+      "question": "open gate",
+      "expected_indices": [
+        2
+      ],
+      "returned_indices": [
+        2
+      ],
+      "mode": "incident",
+      "pass": true
+    },
+    {
+      "case": "battery-low",
+      "question": "battery fault",
+      "expected_indices": [
+        2
+      ],
+      "returned_indices": [
+        2
+      ],
+      "mode": "incident",
+      "pass": true
+    },
+    {
+      "case": "wind-sustained",
+      "question": "high wind",
+      "expected_indices": [
+        3
+      ],
+      "returned_indices": [
+        3
+      ],
+      "mode": "incident",
+      "pass": true
+    },
+    {
+      "case": "repeat-entries",
+      "question": "repeat vehicle visit",
+      "expected_indices": [
+        4
+      ],
+      "returned_indices": [
+        4
+      ],
+      "mode": "incident",
+      "pass": true
+    },
+    {
+      "case": "late-pose",
+      "question": "telemetry outage",
+      "expected_indices": [
+        2
+      ],
+      "returned_indices": [
+        2
+      ],
+      "mode": "incident",
+      "pass": true
+    },
+    {
+      "case": "dwell-interruption",
+      "question": "loitering",
+      "expected_indices": [],
+      "returned_indices": [],
+      "mode": "abstain",
+      "pass": true
+    },
+    {
+      "case": "caption-tag",
+      "question": "smoke",
+      "expected_indices": [
+        2
+      ],
+      "returned_indices": [
+        2
+      ],
+      "mode": "incident",
+      "pass": true
+    }
+  ],
+  "metrics": {
+    "expected": 23,
+    "true_positive": 23,
+    "false_positive": 0,
+    "false_negative": 0,
+    "critical_expected": 13,
+    "critical_detected": 13,
+    "negative_patrols": 8,
+    "negative_warning_false_alarms": 0,
+    "negative_night_patrols": 7,
+    "negative_night_false_alarms": 0,
+    "warning_false_alarms": 0,
+    "severity_correct": 23,
+    "citations_returned": 22,
+    "citations_resolvable": 22,
+    "citations_relevant": 22,
+    "expected_citations": 22,
+    "match_citations": 22,
+    "queries": 24,
+    "exact_query_pass": 24,
+    "negative_queries": 3,
+    "negative_query_pass": 3
+  },
+  "by_type": {
+    "breach": {
+      "expected": 6,
+      "detected": 6,
+      "false_positive": 0
+    },
+    "hazard": {
+      "expected": 7,
+      "detected": 7,
+      "false_positive": 0
+    },
+    "telemetry": {
+      "expected": 3,
+      "detected": 3,
+      "false_positive": 0
+    },
+    "loiter": {
+      "expected": 2,
+      "detected": 2,
+      "false_positive": 0
+    },
+    "unauthorized": {
+      "expected": 1,
+      "detected": 1,
+      "false_positive": 0
+    },
+    "open_gate": {
+      "expected": 1,
+      "detected": 1,
+      "false_positive": 0
+    },
+    "safety_fault": {
+      "expected": 2,
+      "detected": 2,
+      "false_positive": 0
+    },
+    "repeat_visit": {
+      "expected": 1,
+      "detected": 1,
+      "false_positive": 0
+    }
+  },
+  "frames": 203,
+  "sync": {
+    "matched": 199,
+    "stale": 4
+  },
+  "episode_recall": 1.0,
+  "episode_precision": 1.0,
+  "critical_recall": 1.0,
+  "negative_control_false_alarms_per_patrol": 0.0,
+  "negative_night_false_alarms_per_patrol": 0.0,
+  "citation_resolvability": 1.0,
+  "citation_precision": 1.0,
+  "citation_recall": 1.0,
+  "latency": {
+    "n": 203,
+    "mean_ms": 0.793,
+    "p50_ms": 0.653,
+    "p95_ms": 1.7,
+    "max_ms": 7.771
+  },
+  "http_delivery": {
+    "n": 5,
+    "mean_ms": 18.786,
+    "p50_ms": 21.723,
+    "p95_ms": 30.534,
+    "max_ms": 31.978
+  },
+  "environment": {
+    "python": "3.12.16",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41"
+  },
+  "limitations": "Fixture episode evaluation, not real model accuracy. In-process SQLite ingest-to-commit with simulated join wait excluded; HTTP TestClient observation sampled every 20 ms; no cloud or browser timing."
+}

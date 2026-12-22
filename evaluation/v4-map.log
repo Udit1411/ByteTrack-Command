@@ -1,0 +1,2 @@
+PASS map model: projection, as-of marker, no stale/future event markers, broken trace, off-map withholding.
+PASS no links across legs in either viewport, no gap interpolation, conflicting position withheld and off-site fix clears the last marker.
